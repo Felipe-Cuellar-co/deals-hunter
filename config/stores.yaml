@@ -1,0 +1,62 @@
+# Allowlist of stores. Only stores listed here are ever scanned — every one is an
+# established, legally registered retailer operating in Colombia.
+#
+# Many of them also host third-party marketplace sellers. By default only offers
+# sold by the store itself (or a seller named in trusted_sellers) are kept.
+#
+# type:
+#   vtex         public VTEX catalogue search API
+#   falabella    search page data
+#   mercadolibre official MercadoLibre API (needs your own credentials, see README)
+#
+# trusted_sellers: seller-name fragments (case/accents ignored) accepted for that store.
+
+stores:
+  - id: exito
+    name: Éxito
+    type: vtex
+    base_url: https://www.exito.com
+    trusted_sellers: ["exito"]
+
+  - id: jumbo
+    name: Jumbo
+    type: vtex
+    base_url: https://www.jumbocolombia.com
+    trusted_sellers: ["cencosud", "jumbo"]
+
+  - id: olimpica
+    name: Olímpica
+    type: vtex
+    base_url: https://www.olimpica.com
+    trusted_sellers: ["olimpica"]
+
+  - id: sony
+    name: Sony Store
+    type: vtex
+    base_url: https://store.sony.com.co
+    trusted_sellers: ["sony"]
+
+  - id: pepeganga
+    name: Pepe Ganga
+    type: vtex
+    base_url: https://www.pepeganga.com
+    trusted_sellers: ["pepe ganga", "pepeganga"]
+
+  - id: panamericana
+    name: Panamericana
+    type: vtex
+    base_url: https://www.panamericana.com.co
+    trusted_sellers: ["panamericana"]
+
+  - id: falabella
+    name: Falabella
+    type: falabella
+    base_url: https://www.falabella.com.co
+    trusted_sellers: ["falabella"]
+
+  - id: mercadolibre
+    name: MercadoLibre (tiendas oficiales)
+    type: mercadolibre
+    site: MCO
+    enabled: false          # set true after adding ML_CLIENT_ID / ML_CLIENT_SECRET
+    official_stores_only: true

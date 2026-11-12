@@ -1,0 +1,42 @@
+name: Scan deals
+
+on:
+  schedule:
+    - cron: "17 */4 * * *"   # every 4 hours (UTC), 6 scans a day
+  workflow_dispatch:
+
+permissions:
+  contents: write   # commit price history
+  issues: write     # open an issue when a deal is found
+
+concurrency:
+  group: scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Scan stores
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ML_CLIENT_ID: ${{ secrets.ML_CLIENT_ID }}
+          ML_CLIENT_SECRET: ${{ secrets.ML_CLIENT_SECRET }}
+        run: python -m deals_hunter scan --notify
+      - name: Save price history
+        if: always()
+        run: |
+          git config user.name "deals-hunter-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data reports
+          git diff --cached --quiet || git commit -m "Price scan $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push

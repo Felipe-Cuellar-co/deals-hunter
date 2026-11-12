@@ -1,0 +1,53 @@
+# What to hunt for. Add a new block to track something else — no code changes needed.
+#
+# Fields per item:
+#   id            short unique slug (used in history files and --item)
+#   name          label shown in reports and alerts
+#   queries       search terms sent to every store
+#   include_any   the title must contain at least one of these (whole words, accents ignored)
+#   include_all   (optional) the title must contain all of these
+#   exclude       titles containing any of these are dropped (accessories, lookalikes...)
+#   min_price     COP. Anything cheaper is treated as an accessory or a scam and dropped
+#   max_price     (optional) COP. Ignore anything more expensive
+#   target_price  (optional) COP. Always alert at or below this price
+#   min_inches    (optional) minimum screen size parsed from the title
+#   drop_pct      (optional) override the global "drop vs 30-day median" threshold
+
+settings:
+  drop_pct: 12            # alert when price is this % below the product's own 30-day median
+  claimed_pct: 35         # flag in the report when the store itself claims at least this discount
+  alert_on_claimed: false # true = also alert on those (noisy: "before" prices are often inflated)
+  history_days: 30        # window used for the median
+  max_results_per_query: 100
+
+items:
+  - id: tv
+    name: Televisor
+    queries: ["televisor", "smart tv"]
+    include_any: ["televisor", "tv", "smart tv"]
+    exclude: ["soporte", "base", "control", "antena", "cable", "rack", "mesa", "mueble",
+              "protector", "decodificador", "tv box", "barra de sonido", "repuesto",
+              "monitor", "proyector", "reacondicionado", "usado"]
+    min_price: 700000
+    min_inches: 50
+    # target_price: 1800000
+
+  - id: ps5
+    name: PlayStation 5 (consola)
+    queries: ["playstation 5", "consola ps5"]
+    include_any: ["playstation 5", "ps5", "play station 5"]
+    include_all: ["consola"]
+    exclude: ["control", "audifonos", "diadema", "portal", "soporte", "funda", "skin",
+              "cargador", "ps4", "playstation 4", "reacondicionado", "usado", "volante",
+              "camara", "disco duro", "lector"]
+    min_price: 1500000
+    # target_price: 2000000
+
+  - id: gta6
+    name: GTA VI
+    queries: ["gta vi", "grand theft auto vi", "gta 6"]
+    include_any: ["gta vi", "gta 6", "grand theft auto vi", "grand theft auto 6"]
+    exclude: ["camiseta", "poster", "llavero", "tarjeta", "gorra", "figura", "funko",
+              "consola", "usado", "control", "dualsense", "audifonos"]
+    min_price: 150000
+    # target_price: 280000
