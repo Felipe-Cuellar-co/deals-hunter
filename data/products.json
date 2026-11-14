@@ -252,6 +252,17 @@
   "title": "Televisor 65 pulgadas |4K UHD OLED Evo|Dolby Vision |OLED65C6PSA|Incluye AI Magic Remote",
   "url": "https://www.falabella.com.co/falabella-co/product/73581822/oled-65-lg-oled65c6psaawc"
  },
+ "falabella:73600041": {
+  "brand": "SAMSUNG",
+  "first_seen": "2026-11-14",
+  "item": "tv",
+  "last_price": 3299900,
+  "last_seen": "2026-11-14",
+  "seller": "Falabella",
+  "store": "Falabella",
+  "title": "Televisor I I 75 Pulgadas I 4K I Mini LED I UN75M75HAKXZL",
+  "url": "https://www.falabella.com.co/falabella-co/product/73600041/tv-samsung-75-mini-led-un75m75hakx"
+ },
  "falabella:73600042": {
   "brand": "SAMSUNG",
   "first_seen": "2026-11-12",
@@ -279,7 +290,7 @@
   "first_seen": "2026-11-12",
   "item": "tv",
   "last_price": 1790000,
-  "last_seen": "2026-11-13",
+  "last_seen": "2026-11-14",
   "seller": "Falabella",
   "store": "Falabella",
   "title": "Televisor I I Smart 55” Mini LED M75H 4K + Barra B-400F",
@@ -318,12 +329,23 @@
   "title": "Televisor 65 pulgadas |4K UHD QNED Mini LED ART Gallery |65LX7BPSA |Incluye Marco Tipo Cuadro",
   "url": "https://www.falabella.com.co/falabella-co/product/73604257/tv-65-uhd-lg-65lx7bpsaawcq"
  },
+ "falabella:73604262": {
+  "brand": "LG",
+  "first_seen": "2026-11-14",
+  "item": "tv",
+  "last_price": 4899900,
+  "last_seen": "2026-11-14",
+  "seller": "Falabella",
+  "store": "Falabella",
+  "title": "Televisor 85 pulgadas|NANO 4K UHD|webOs 26|85NU855BPSA|Incluye AI Magic Remote",
+  "url": "https://www.falabella.com.co/falabella-co/product/73604262/tv-85-uhd-85nu855bpsaawc"
+ },
  "falabella:73623098": {
   "brand": "SAMSUNG",
   "first_seen": "2026-11-12",
   "item": "tv",
   "last_price": 8999900,
-  "last_seen": "2026-11-13",
+  "last_seen": "2026-11-14",
   "seller": "Falabella",
   "store": "Falabella",
   "title": "Televisor I 77 Pulgadas I OLED I QN77S85HAEXZL",
@@ -796,7 +818,7 @@
   "first_seen": "2026-11-12",
   "item": "tv",
   "last_price": 4499900,
-  "last_seen": "2026-11-13",
+  "last_seen": "2026-11-14",
   "seller": "Cencosud - Colombia",
   "store": "Jumbo",
   "title": "Televisor Tcl 75\" Pulgadas Mini-LED 4K UHD Smart Tv 75C6K",
@@ -1375,10 +1397,11 @@
   "url": "https://www.olimpica.com/televisor-lg-55-pulgadas-led-139-cm-55ua7300psb-awcq/p"
  },
  "olimpica:2334891": {
+  "alerted_price": 2099000,
   "brand": "CAIXUN",
   "first_seen": "2026-11-12",
   "item": "tv",
-  "last_price": 5099900,
+  "last_price": 2099000,
   "last_seen": "2026-11-14",
   "seller": "Olimpica",
   "store": "Olímpica",
