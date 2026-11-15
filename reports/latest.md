@@ -1,4 +1,4 @@
-# Deals Hunter — 2026-11-15 01:38 (hora Colombia)
+# Deals Hunter — 2026-11-15 10:41 (hora Colombia)
 
 ## Alertas nuevas en este escaneo
 
@@ -6,7 +6,7 @@ Ninguna.
 
 ## Televisor
 
-135 productos seguidos. Los 15 más baratos:
+131 productos seguidos. Los 15 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
@@ -44,11 +44,11 @@ Ninguna.
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
-| $362.502 | $369.900 | — | [PS5 Grand Theft Auto VI](https://store.sony.com.co/ps5-grand-theft-auto-vi/p) | Sony Store |  |
 | $369.900 | — | — | [Juego Play Station 5 Grand Theft Auto VI (Voucher Descargable)](https://www.jumbocolombia.com/juego-play-station-5-grand-theft-auto-vi-451833/p) | Jumbo |  |
+| $369.900 | — | — | [PS5 Grand Theft Auto VI](https://store.sony.com.co/ps5-grand-theft-auto-vi/p) | Sony Store |  |
 | $369.900 | — | — | [Videojuego PS5 Grand Theft Auto VI (Voucher Descargable) - Playstation](https://www.pepeganga.com/videojuego-ps5-grand-theft-auto-vi-voucher-descargable-playstation-710425676314/p) | Pepe Ganga |  |
-| $369.900 | — | — | [Juego Grand Theft Auto VI para PS5](https://www.panamericana.com.co/juego-grand-theft-auto-vi-para-ps5-731559/p) | Panamericana |  |
 | $369.900 | — | — | [Juego Grand Theft Auto VI para XBOX](https://www.panamericana.com.co/juego-grand-theft-auto-vi-para-xbox-731561/p) | Panamericana |  |
+| $369.900 | — | — | [Juego Grand Theft Auto VI para PS5](https://www.panamericana.com.co/juego-grand-theft-auto-vi-para-ps5-731559/p) | Panamericana |  |
 | $369.900 | — | — | [Juego PS5 Grand Theft Auto VI](https://www.falabella.com.co/falabella-co/product/73764564/juego-ps5-grand-theft-auto-vi) | Falabella |  |
 
 ## Estado de las tiendas
@@ -57,7 +57,7 @@ Ninguna.
 |---|---|
 | Éxito | bloqueada (HTTP 403 from www.exito.com) |
 | Jumbo | ok · 60 productos |
-| Olímpica | ok · 32 productos |
+| Olímpica | ok · 28 productos |
 | Sony Store | ok · 2 productos |
 | Pepe Ganga | ok · 2 productos |
 | Panamericana | ok · 6 productos |
