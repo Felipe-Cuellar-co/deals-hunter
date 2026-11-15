@@ -1,4 +1,4 @@
-# Deals Hunter — 2026-11-15 10:41 (hora Colombia)
+# Deals Hunter — 2026-11-15 16:03 (hora Colombia)
 
 ## Alertas nuevas en este escaneo
 
@@ -56,12 +56,12 @@ Ninguna.
 | Tienda | Estado |
 |---|---|
 | Éxito | bloqueada (HTTP 403 from www.exito.com) |
-| Jumbo | ok · 60 productos |
-| Olímpica | ok · 28 productos |
+| Jumbo | ok · 59 productos |
+| Olímpica | ok · 32 productos |
 | Sony Store | ok · 2 productos |
 | Pepe Ganga | ok · 2 productos |
 | Panamericana | ok · 6 productos |
-| Falabella | ok · 44 productos |
+| Falabella | ok · 41 productos |
 | MercadoLibre (tiendas oficiales) | desactivada |
 
 ✅ = respaldada por historial propio o precio objetivo · ⚠️ = descuento anunciado por la tienda, sin verificar
