@@ -15,7 +15,7 @@ from statistics import median
 from .models import Deal, Offer, WatchItem
 from .storage import History
 
-MIN_DAYS_FOR_MEDIAN = 3
+MIN_DAYS_FOR_MEDIAN = 7  # fewer days and one day at full list price fakes a "drop"
 MIN_DAYS_FOR_LOW = 7
 REALERT_FACTOR = 0.97   # alert again only if at least 3% cheaper than the last alert
 RESET_FACTOR = 1.05     # forget the alert once the price is 5% above it again

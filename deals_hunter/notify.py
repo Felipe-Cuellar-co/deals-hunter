@@ -57,7 +57,8 @@ def _github_issue(token: str, repo: str, deals: list[Deal]) -> None:
     resp = requests.post(
         f"https://api.github.com/repos/{repo}/issues",
         headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"},
-        json={"title": title, "body": body, "labels": ["deal"]},
+        # Assigning the owner makes GitHub notify them even if they don't watch the repo.
+        json={"title": title, "body": body, "labels": ["deal"], "assignees": [repo.split("/")[0]]},
         timeout=30,
     )
     resp.raise_for_status()

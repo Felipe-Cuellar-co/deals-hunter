@@ -19,6 +19,8 @@ Latest results: [reports/latest.md](reports/latest.md)
    - at least 12% below that product's own 30-day median, or
    - a new all-time low after a week or more of tracking.
 
+The median needs 7 days of history for a product before it is used.
+
 Store-announced discounts ("antes $X") are shown in the report marked ⚠️ but do not alert:
 nearly every TV claims −50%, so they mean little on their own.
 

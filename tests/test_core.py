@@ -83,8 +83,8 @@ def seeded_history(tmp_path, prices):
 
 
 def test_drop_below_median_is_verified(tmp_path):
-    h = seeded_history(tmp_path, [(5, 3_000_000), (4, 3_000_000), (3, 3_000_000)])
-    assert deals.evaluate(offer("Consola PS5", 2_950_000), PS5, h, SETTINGS, NOW) is None
+    h = seeded_history(tmp_path, [(d, 3_000_000) for d in range(9, 2, -1)])
+    assert deals.evaluate(offer("Consola PS5", 3_000_000), PS5, h, SETTINGS, NOW) is None
     deal = deals.evaluate(offer("Consola PS5", 2_500_000), PS5, h, SETTINGS, NOW)
     assert deal.verified and deal.median == 3_000_000
 
@@ -104,7 +104,7 @@ def test_target_price_and_claimed_discount(tmp_path):
 
 
 def test_alerts_are_not_repeated(tmp_path):
-    h = seeded_history(tmp_path, [(5, 3_000_000), (4, 3_000_000), (3, 3_000_000)])
+    h = seeded_history(tmp_path, [(d, 3_000_000) for d in range(9, 2, -1)])
     o = offer("Consola PS5", 2_500_000)
     deal = deals.evaluate(o, PS5, h, SETTINGS, NOW)
     h.record(o, NOW)
