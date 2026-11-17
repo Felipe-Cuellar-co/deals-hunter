@@ -127,3 +127,26 @@ def test_history_roundtrip(tmp_path):
     again = History(tmp_path)
     assert [p for _, p in again.rows["s:1"]] == [3_000_000, 2_800_000]
     assert again.products["s:1"]["last_price"] == 2_800_000
+
+
+def test_dashboard_parses_a_scan_report():
+    from deals_hunter.dashboard import parse_report
+
+    text = (
+        "# Deals Hunter — 2026-11-14 06:31 (hora Colombia)\n\n"
+        "## Alertas nuevas en este escaneo\n\n"
+        "- ✅ **[TV Hyundai 55](https://example.com/tv/p)** — $1.430.751 en Olímpica  \n"
+        "  51% bajo su mediana de 30 días ($2.919.900)\n\n"
+        "## Televisor\n\n134 productos seguidos. Los 15 más baratos:\n\n"
+        "## Estado de las tiendas\n\n| Tienda | Estado |\n|---|---|\n"
+        "| Éxito | bloqueada (HTTP 403 from www.exito.com) |\n"
+        "| Jumbo | ok · 62 productos |\n"
+        "| MercadoLibre (tiendas oficiales) | desactivada |\n"
+    )
+    run, stores, alerts = parse_report(text, {"Televisor": "Televisor"}, {"https://example.com/tv/p": "Televisor"})
+    assert run["run"] == "2026-11-14T06:31-05:00"
+    assert run["Televisor"] == 134
+    assert (run["stores_ok"], run["stores_failed"], run["store_products"], run["alerts"]) == (1, 1, 62, 1)
+    assert [s["state"] for s in stores] == ["failed", "ok", "off"]
+    assert alerts[0]["price"] == 1430751 and alerts[0]["store"] == "Olímpica"
+    assert alerts[0]["reason"].startswith("51% bajo")

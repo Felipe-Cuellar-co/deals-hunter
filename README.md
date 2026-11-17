@@ -53,6 +53,11 @@ python -m venv .venv
 Useful options: `--dry-run` (print, save nothing), `--item ps5`, `--store exito`,
 `--notify` (send alerts). Tests: `python -m pytest`.
 
+Dashboard data: `python -m deals_hunter dashboard-data` writes `build/dashboard/*.json`
+(price history, every scan's store status and alerts, read from `data/` and the report in
+each commit). Those are the files attached to the dashboard artifact; upload them again to
+refresh it.
+
 ## Run it daily on GitHub (free)
 
 1. Create a **private** repository on your personal GitHub account and push this project.

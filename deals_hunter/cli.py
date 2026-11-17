@@ -132,6 +132,17 @@ def cmd_notify_test(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_dashboard_data(args: argparse.Namespace) -> int:
+    from . import dashboard
+
+    root = Path(args.root)
+    out = Path(args.out) if args.out else root / "build" / "dashboard"
+    for name, n in dashboard.export(root, out).items():
+        print(f"  {name}.json: {n} filas")
+    print(f"\nArchivos del dashboard: {out}")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     for stream in (sys.stdout, sys.stderr):
         if hasattr(stream, "reconfigure"):
@@ -148,5 +159,8 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("telegram-setup", help="connect a Telegram bot (interactive)").set_defaults(
         func=cmd_telegram_setup)
     sub.add_parser("notify-test", help="send a Telegram test message").set_defaults(func=cmd_notify_test)
+    dash = sub.add_parser("dashboard-data", help="export scan history as the dashboard's data files")
+    dash.add_argument("--out", help="output folder (default: build/dashboard)")
+    dash.set_defaults(func=cmd_dashboard_data)
     args = parser.parse_args(argv)
     return args.func(args)
