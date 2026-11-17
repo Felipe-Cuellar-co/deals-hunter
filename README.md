@@ -63,8 +63,11 @@ Alerts:
 
 - **GitHub issue** (no setup): each batch of new deals opens an issue labelled `deal`.
   GitHub emails you if you watch the repo.
-- **Telegram** (optional): create a bot with @BotFather, then add the repository secrets
-  `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`.
+- **Telegram** (optional): create a bot with @BotFather, then run
+  `python -m deals_hunter telegram-setup` in a terminal. It asks for the token (hidden),
+  finds your chat, sends a test message and saves the `TELEGRAM_BOT_TOKEN` and
+  `TELEGRAM_CHAT_ID` repository secrets. To check GitHub can reach Telegram: Actions →
+  Scan deals → Run workflow → tick "Only send a Telegram test message".
 
 ### MercadoLibre (optional)
 

@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "17 */4 * * *"   # every 4 hours (UTC), 6 scans a day
   workflow_dispatch:
+    inputs:
+      telegram_test:
+        description: "Only send a Telegram test message (no scan)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write   # commit price history
@@ -24,7 +29,14 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+      - name: Telegram test message
+        if: inputs.telegram_test
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m deals_hunter notify-test
       - name: Scan stores
+        if: ${{ !inputs.telegram_test }}
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -33,7 +45,7 @@ jobs:
           ML_CLIENT_SECRET: ${{ secrets.ML_CLIENT_SECRET }}
         run: python -m deals_hunter scan --notify
       - name: Save price history
-        if: always()
+        if: ${{ always() && !inputs.telegram_test }}
         run: |
           git config user.name "deals-hunter-bot"
           git config user.email "actions@users.noreply.github.com"

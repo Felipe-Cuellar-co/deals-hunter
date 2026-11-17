@@ -111,6 +111,27 @@ def cmd_scan(args: argparse.Namespace) -> int:
     return 0 if any(s.startswith("ok") for s in status.values()) else 1
 
 
+def cmd_telegram_setup(args: argparse.Namespace) -> int:
+    from . import telegram_setup
+
+    return telegram_setup.run(Path(args.root))
+
+
+def cmd_notify_test(args: argparse.Namespace) -> int:
+    """Send a Telegram test message using TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID."""
+    import os
+
+    from . import telegram_setup
+
+    token, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+    if not token or not chat:
+        print("TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID are not set.", file=sys.stderr)
+        return 1
+    telegram_setup.send_test(token, chat, "desde GitHub" if os.environ.get("GITHUB_ACTIONS") else "prueba")
+    print("Telegram test message sent.")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     for stream in (sys.stdout, sys.stderr):
         if hasattr(stream, "reconfigure"):
@@ -124,5 +145,8 @@ def main(argv: list[str] | None = None) -> int:
     scan.add_argument("--notify", action="store_true", help="send alerts (Telegram / GitHub issue)")
     scan.add_argument("--dry-run", action="store_true", help="print the report, save nothing")
     scan.set_defaults(func=cmd_scan)
+    sub.add_parser("telegram-setup", help="connect a Telegram bot (interactive)").set_defaults(
+        func=cmd_telegram_setup)
+    sub.add_parser("notify-test", help="send a Telegram test message").set_defaults(func=cmd_notify_test)
     args = parser.parse_args(argv)
     return args.func(args)
