@@ -1,4 +1,4 @@
-# Deals Hunter — 2026-11-16 13:35 (hora Colombia)
+# Deals Hunter — 2026-11-16 21:57 (hora Colombia)
 
 ## Alertas nuevas en este escaneo
 
@@ -6,11 +6,10 @@ Ninguna.
 
 ## Televisor
 
-133 productos seguidos. Los 15 más baratos:
+132 productos seguidos. Los 15 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
-| $1.007.904 | $2.099.800 | — | [Televisor Caixun 50 Pulgadas UHD Smart Google C50Kaug](https://www.olimpica.com/televisor-caixun-50-pulgadas-127cm-smart-google-uhd-c50kaug/p) | Olímpica | ⚠️ La tienda anuncia -52% (antes $2.099.800, sin verificar) |
 | $1.090.353 | $2.319.900 | — | [Televisor Hyundai 50 Pulgadas UHD 4K Roku Hyled5023](https://www.olimpica.com/televisor-hyundai-50-pulgadas-127cm-hyled5023-roku/p) | Olímpica | ⚠️ La tienda anuncia -53% (antes $2.319.900, sin verificar) |
 | $1.099.900 | $2.999.900 | — | [Televisor 50 Pulgadas I inch DVBT I QLED I UHD Roku TV](https://www.falabella.com.co/falabella-co/product/73624355/jvc-50-inch-dvbt-qled-uhd-roku-tv) | Falabella | ⚠️ La tienda anuncia -63% (antes $2.999.900, sin verificar) |
 | $1.124.900 | $3.199.900 | — | [Televisor Caixun 55" Pulgadas Smart TV UHD 4K C55KAUZ](https://www.jumbocolombia.com/televisor-caixun-55-pulgadas-smart-tv-uhd-4k-c55kauz-3735322/p) | Jumbo | ⚠️ La tienda anuncia -65% (antes $3.199.900, sin verificar) |
@@ -25,6 +24,7 @@ Ninguna.
 | $1.203.957 | $2.799.900 | — | [Televisor Olimpo 50 Pulgadas UHD Google TV 50U8300S](https://www.olimpica.com/televisor-olimpo-50-pulgadas-127cm-uhd-50u8300s-google/p) | Olímpica | ⚠️ La tienda anuncia -57% (antes $2.799.900, sin verificar) |
 | $1.249.900 | — | — | [Televisor Challenger 50" Pulgadas LED UHD BT GOOGLETV 50TG2771](https://www.jumbocolombia.com/televisor-challenger-50-pulgadas-led-uhd-bt-googletv-50tg2771-3745291/p) | Jumbo |  |
 | $1.369.900 | $1.729.900 | — | [Televisor Hyundai de 55” smart 4K UHD LED HYLED5528G](https://www.panamericana.com.co/televisor-hyundai-de-55-smart-4k-uhd-led-hyled5528g-730595/p) | Panamericana |  |
+| $1.399.900 | $3.199.900 | — | [Televisor Caixun 55" Smart TV Qled 4K C55KAUZQ](https://www.jumbocolombia.com/televisor-caixun-55-smart-tv-qled-4k-c55kauzq-436458/p) | Jumbo | ⚠️ La tienda anuncia -56% (antes $3.199.900, sin verificar) |
 
 ## PlayStation 5 (consola)
 
@@ -44,7 +44,7 @@ Ninguna.
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
-| $369.900 | — | — | [PS5 Grand Theft Auto VI](https://store.sony.com.co/ps5-grand-theft-auto-vi/p) | Sony Store |  |
+| $362.502 | $369.900 | — | [PS5 Grand Theft Auto VI](https://store.sony.com.co/ps5-grand-theft-auto-vi/p) | Sony Store |  |
 | $369.900 | — | — | [Videojuego PS5 Grand Theft Auto VI (Voucher Descargable) - Playstation](https://www.pepeganga.com/videojuego-ps5-grand-theft-auto-vi-voucher-descargable-playstation-710425676314/p) | Pepe Ganga |  |
 | $369.900 | — | — | [Juego Grand Theft Auto VI para XBOX](https://www.panamericana.com.co/juego-grand-theft-auto-vi-para-xbox-731561/p) | Panamericana |  |
 | $369.900 | — | — | [Juego Grand Theft Auto VI para PS5](https://www.panamericana.com.co/juego-grand-theft-auto-vi-para-ps5-731559/p) | Panamericana |  |
@@ -56,11 +56,11 @@ Ninguna.
 |---|---|
 | Éxito | bloqueada (HTTP 403 from www.exito.com) |
 | Jumbo | ok · 59 productos |
-| Olímpica | ok · 32 productos |
+| Olímpica | ok · 28 productos |
 | Sony Store | ok · 2 productos |
 | Pepe Ganga | ok · 2 productos |
 | Panamericana | ok · 6 productos |
-| Falabella | ok · 42 productos |
+| Falabella | ok · 45 productos |
 | MercadoLibre (tiendas oficiales) | desactivada |
 
 ✅ = respaldada por historial propio o precio objetivo · ⚠️ = descuento anunciado por la tienda, sin verificar
