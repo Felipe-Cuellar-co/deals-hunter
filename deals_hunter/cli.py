@@ -97,6 +97,7 @@ def cmd_scan(args: argparse.Namespace) -> int:
     channels = notify.send(new_alerts) if args.notify else []
     for deal in new_alerts:
         deal_rules.mark_alerted(deal, history)
+        history.log_alert(deal.offer, deal.verified, "; ".join(deal.reasons), now)
     history.save(now)
     out = root / "reports" / "latest.md"
     out.parent.mkdir(exist_ok=True)
@@ -109,6 +110,22 @@ def cmd_scan(args: argparse.Namespace) -> int:
         print("\n" + notify.format_deal(deal))
     print(f"\nReporte: {out}")
     return 0 if any(s.startswith("ok") for s in status.values()) else 1
+
+
+def cmd_daily_summary(args: argparse.Namespace) -> int:
+    from . import summary
+
+    root = Path(args.root)
+    items, _, _ = load_config(root)
+    text = summary.build(items, History(root / "data"), datetime.now(timezone.utc))
+    if not args.send:
+        print(text)
+        return 0
+    if not notify.telegram_text(text):
+        print("TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID are not set.", file=sys.stderr)
+        return 1
+    print("Daily summary sent to Telegram.")
+    return 0
 
 
 def cmd_telegram_setup(args: argparse.Namespace) -> int:
@@ -158,6 +175,9 @@ def main(argv: list[str] | None = None) -> int:
     scan.set_defaults(func=cmd_scan)
     sub.add_parser("telegram-setup", help="connect a Telegram bot (interactive)").set_defaults(
         func=cmd_telegram_setup)
+    daily = sub.add_parser("daily-summary", help="daily Telegram summary from the stored history")
+    daily.add_argument("--send", action="store_true", help="send to Telegram (default: print)")
+    daily.set_defaults(func=cmd_daily_summary)
     sub.add_parser("notify-test", help="send a Telegram test message").set_defaults(func=cmd_notify_test)
     dash = sub.add_parser("dashboard-data", help="export scan history as the dashboard's data files")
     dash.add_argument("--out", help="output folder (default: build/dashboard)")

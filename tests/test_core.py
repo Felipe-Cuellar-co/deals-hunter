@@ -150,3 +150,25 @@ def test_dashboard_parses_a_scan_report():
     assert [s["state"] for s in stores] == ["failed", "ok", "off"]
     assert alerts[0]["price"] == 1430751 and alerts[0]["store"] == "Olímpica"
     assert alerts[0]["reason"].startswith("51% bajo")
+
+
+def test_daily_summary(tmp_path):
+    from deals_hunter import summary
+
+    h = History(tmp_path)
+    old = offer("Consola PS5 Slim", 3_000_000, pid="1")
+    old.item_id = "ps5"
+    h.record(old, NOW - timedelta(days=5))
+    cheap = offer("Consola PS5 <Digital>", 2_500_000, pid="2")
+    cheap.item_id = "ps5"
+    h.record(cheap, NOW - timedelta(hours=3))
+    h.record(offer("Consola PS5 Slim", 2_900_000, pid="1"), NOW - timedelta(hours=3))
+    h.log_alert(cheap, True, "17% bajo su mediana", NOW - timedelta(hours=3))
+    h.save(NOW)
+    text = summary.build([PS5, GTA], History(tmp_path), NOW)
+    assert "2 productos disponibles" in text
+    assert text.index("$2.500.000") < text.index("$2.900.000")      # cheapest first
+    assert "&lt;Digital&gt;" in text                                 # HTML-escaped for Telegram
+    assert "✅ $2.500.000" in text and "17% bajo su mediana" in text  # alert in last 24 h
+    assert "Mínimo registrado: $2.500.000" in text
+    assert "GTA VI</b> · 0 productos" in text and "Sin resultados recientes" in text

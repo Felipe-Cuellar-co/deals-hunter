@@ -40,6 +40,30 @@ def send(deals: list[Deal]) -> list[str]:
     return used
 
 
+def telegram_text(text: str) -> bool:
+    """Send one HTML-formatted message (split if too long). False if not configured."""
+    token, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+    if not token or not chat:
+        return False
+    chunks, chunk = [], ""
+    for line in text.splitlines():
+        if chunk and len(chunk) + len(line) + 1 > 3900:   # Telegram limit is 4096
+            chunks.append(chunk)
+            chunk = ""
+        chunk += line + "\n"
+    if chunk:
+        chunks.append(chunk)
+    for part in chunks:
+        resp = requests.post(
+            f"https://api.telegram.org/bot{token}/sendMessage",
+            json={"chat_id": chat, "text": part, "parse_mode": "HTML",
+                  "disable_web_page_preview": True},
+            timeout=30,
+        )
+        resp.raise_for_status()
+    return True
+
+
 def _telegram(token: str, chat: str, deals: list[Deal]) -> None:
     for deal in deals[:20]:
         resp = requests.post(

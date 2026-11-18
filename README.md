@@ -74,6 +74,14 @@ Alerts:
   `TELEGRAM_CHAT_ID` repository secrets. To check GitHub can reach Telegram: Actions →
   Scan deals → Run workflow → tick "Only send a Telegram test message".
 
+### Daily summary on Telegram
+
+Every day at about 8:00 a.m. (Colombia) the `Daily summary` workflow sends one Telegram
+message with, for each watchlist item: how many products are available, the three
+cheapest right now, the lowest price ever recorded, and the alerts from the last 24 hours.
+It reads the stored history only. Preview it with `python -m deals_hunter daily-summary`,
+or send one now from Actions → Daily summary → Run workflow.
+
 ### MercadoLibre (optional)
 
 MercadoLibre requires authentication. Create a free app at

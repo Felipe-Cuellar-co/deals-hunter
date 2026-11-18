@@ -18,6 +18,8 @@ Personal price tracker for legitimate Colombian stores. Python 3.12+, deps in `r
 - `matching.py` filters listings; `deals.py` decides what is a deal; `storage.py` writes
   `data/history/YYYY-MM.csv` and `data/products.json`; `report.py` writes `reports/latest.md`.
 - `.github/workflows/scan.yml` runs the scan every 4 hours and commits `data/` and `reports/`.
+- `.github/workflows/daily-summary.yml` sends `summary.py`'s Telegram message daily at 13:00 UTC.
+- `data/alerts.csv` logs every alert sent (used by the daily summary).
 
 ## Rules
 

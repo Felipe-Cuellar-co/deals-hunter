@@ -2,6 +2,7 @@
 
 data/history/YYYY-MM.csv  one row per product per day, plus a row whenever the price changes
 data/products.json        latest known details and alert state per product
+data/alerts.csv           every alert sent, for the daily summary
 """
 from __future__ import annotations
 
@@ -13,6 +14,7 @@ from pathlib import Path
 from .models import Offer
 
 FIELDS = ["ts", "key", "item", "price", "list_price"]
+ALERT_FIELDS = ["ts", "key", "item", "price", "verified", "reason"]
 
 
 class History:
@@ -22,7 +24,9 @@ class History:
         self.products_file = data_dir / "products.json"
         self.rows: dict[str, list[tuple[datetime, int]]] = {}
         self.products: dict[str, dict] = {}
+        self.alerts_file = data_dir / "alerts.csv"
         self._pending: list[dict] = []
+        self._pending_alerts: list[dict] = []
         self._load(keep_days)
 
     def _load(self, keep_days: int) -> None:
@@ -63,8 +67,28 @@ class History:
             "last_seen": now.date().isoformat(),
         })
 
+    def log_alert(self, offer: Offer, verified: bool, reason: str, now: datetime) -> None:
+        self._pending_alerts.append({
+            "ts": now.isoformat(timespec="seconds"), "key": offer.key, "item": offer.item_id,
+            "price": offer.price, "verified": int(verified), "reason": reason,
+        })
+
+    def alerts(self) -> list[dict]:
+        if not self.alerts_file.exists():
+            return []
+        with self.alerts_file.open(encoding="utf-8", newline="") as fh:
+            return list(csv.DictReader(fh))
+
     def save(self, now: datetime) -> None:
         self.history_dir.mkdir(parents=True, exist_ok=True)
+        if self._pending_alerts:
+            new_file = not self.alerts_file.exists()
+            with self.alerts_file.open("a", encoding="utf-8", newline="") as fh:
+                writer = csv.DictWriter(fh, fieldnames=ALERT_FIELDS)
+                if new_file:
+                    writer.writeheader()
+                writer.writerows(self._pending_alerts)
+            self._pending_alerts = []
         if self._pending:
             path = self.history_dir / f"{now:%Y-%m}.csv"
             new_file = not path.exists()
