@@ -1,4 +1,4 @@
-# Deals Hunter — 2026-11-17 18:31 (hora Colombia)
+# Deals Hunter — 2026-11-18 02:33 (hora Colombia)
 
 ## Alertas nuevas en este escaneo
 
@@ -6,7 +6,7 @@ Ninguna.
 
 ## Televisor
 
-137 productos seguidos. Los 15 más baratos:
+136 productos seguidos. Los 15 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
@@ -28,26 +28,24 @@ Ninguna.
 
 ## PlayStation 5 (consola)
 
-5 productos seguidos. Los 5 más baratos:
+4 productos seguidos. Los 4 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
 | $2.899.900 | $2.999.000 | — | [Consola de videojuegos PlayStation 5 Slim Disc 1TB](https://www.falabella.com.co/falabella-co/product/73713895/consola-ps5-disc-edition) | Falabella |  |
-| $2.999.900 | — | — | [Consola Play Station 5 Digital + Juego Gran Turismo 7 (voucher) + Jueg](https://www.jumbocolombia.com/consola-play-station-5-digital-turismo-7-astro-bot-405553/p) | Jumbo |  |
 | $2.999.900 | — | — | [Consola PlayStation: PS5 Slim Digital + 2 Videojuegos / 825GB de Almac](https://www.falabella.com.co/falabella-co/product/73472607/Consola-PlayStation:-PS5-Slim-Digital-+-2-Videojuegos-825GB-de-Almacenamiento-Edicion-Digital-Videojuegos-Incluidos-Astro-Bot-y-Gran-turismo-7) | Falabella |  |
 | $3.199.900 | — | — | [Consola PS5 HW 2115 Estándar + Juego GT7  + Juego Astro Bot - PlayStat](https://www.pepeganga.com/consola-ps5-hw-2115-estandar--juego-gt7--juego-astro-bot-playstation-711719023937/p) | Pepe Ganga |  |
 | $4.399.803 | $4.599.900 | — | [Consola PlayStation 5® Digital PRO 2TB](https://store.sony.com.co/ps5-pro-hw-2tb/p) | Sony Store |  |
 
 ## GTA VI
 
-5 productos seguidos. Los 5 más baratos:
+4 productos seguidos. Los 4 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
-| $369.900 | — | — | [PS5 Grand Theft Auto VI](https://store.sony.com.co/ps5-grand-theft-auto-vi/p) | Sony Store |  |
+| $362.502 | $369.900 | — | [PS5 Grand Theft Auto VI](https://store.sony.com.co/ps5-grand-theft-auto-vi/p) | Sony Store |  |
 | $369.900 | — | — | [Videojuego PS5 Grand Theft Auto VI (Voucher Descargable) - Playstation](https://www.pepeganga.com/videojuego-ps5-grand-theft-auto-vi-voucher-descargable-playstation-710425676314/p) | Pepe Ganga |  |
 | $369.900 | — | — | [Juego Grand Theft Auto VI para PS5](https://www.panamericana.com.co/juego-grand-theft-auto-vi-para-ps5-731559/p) | Panamericana |  |
-| $369.900 | — | — | [Juego Grand Theft Auto VI para XBOX](https://www.panamericana.com.co/juego-grand-theft-auto-vi-para-xbox-731561/p) | Panamericana |  |
 | $369.900 | — | — | [Juego PS5 Grand Theft Auto VI](https://www.falabella.com.co/falabella-co/product/73764564/juego-ps5-grand-theft-auto-vi) | Falabella |  |
 
 ## Estado de las tiendas
@@ -55,12 +53,12 @@ Ninguna.
 | Tienda | Estado |
 |---|---|
 | Éxito | bloqueada (HTTP 403 from www.exito.com) |
-| Jumbo | ok · 59 productos |
-| Olímpica | ok · 29 productos |
+| Jumbo | ok · 58 productos |
+| Olímpica | ok · 31 productos |
 | Sony Store | ok · 2 productos |
 | Pepe Ganga | ok · 2 productos |
-| Panamericana | ok · 6 productos |
-| Falabella | ok · 49 productos |
+| Panamericana | ok · 5 productos |
+| Falabella | ok · 46 productos |
 | MercadoLibre (tiendas oficiales) | desactivada |
 
 ✅ = respaldada por historial propio o precio objetivo · ⚠️ = descuento anunciado por la tienda, sin verificar
