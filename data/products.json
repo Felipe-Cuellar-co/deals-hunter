@@ -531,7 +531,7 @@
   "brand": "SAMSUNG",
   "first_seen": "2026-11-12",
   "item": "tv",
-  "last_price": 2649900,
+  "last_price": 2799900,
   "last_seen": "2026-11-20",
   "seller": "Falabella",
   "store": "Falabella",
@@ -554,7 +554,7 @@
   "first_seen": "2026-11-12",
   "item": "tv",
   "last_price": 3799900,
-  "last_seen": "2026-11-19",
+  "last_seen": "2026-11-20",
   "seller": "Falabella",
   "store": "Falabella",
   "title": "Televisor 65 pulgadas |4K UHD QNED Mini LED ART Gallery |65LX7BPSA |Incluye Marco Tipo Cuadro",
@@ -764,7 +764,7 @@
   "brand": "SAMSUNG",
   "first_seen": "2026-11-12",
   "item": "tv",
-  "last_price": 1699900,
+  "last_price": 1648900,
   "last_seen": "2026-11-20",
   "seller": "Falabella",
   "store": "Falabella",
@@ -887,7 +887,7 @@
   "first_seen": "2026-11-12",
   "item": "gta6",
   "last_price": 369900,
-  "last_seen": "2026-11-19",
+  "last_seen": "2026-11-20",
   "seller": "Falabella",
   "store": "Falabella",
   "title": "Juego PS5 Grand Theft Auto VI",
@@ -1666,6 +1666,17 @@
   "title": "Televisor LG 83\" pulgadas 4K Ultra HD OLED OLED83W6PSA",
   "url": "https://www.jumbocolombia.com/televisor-lg-83-4k-ultra-hd-oled-oled83w6psa-453281/p"
  },
+ "olimpica:2319212": {
+  "brand": "CAIXUN",
+  "first_seen": "2026-11-20",
+  "item": "tv",
+  "last_price": 1439964,
+  "last_seen": "2026-11-20",
+  "seller": "Olimpica",
+  "store": "Olímpica",
+  "title": "Televisor Caixun 55 Pulgadas Karaoke UHD 4K Google TV C55Vsug",
+  "url": "https://www.olimpica.com/televisor-caixun-55-pulgadas-uhd-google-karaoke-c55vsug/p"
+ },
  "olimpica:2322605": {
   "brand": "Olimpo",
   "first_seen": "2026-11-17",
@@ -1787,6 +1798,17 @@
   "title": "Televisor Hisense 100 Pulgadas Qled | 100Q7Qg",
   "url": "https://www.olimpica.com/televisor-hisense-100-pulgadas-qled-|-100q7qg/p"
  },
+ "olimpica:2337070": {
+  "brand": "Challenger",
+  "first_seen": "2026-11-20",
+  "item": "tv",
+  "last_price": 3099900,
+  "last_seen": "2026-11-20",
+  "seller": "Olimpica",
+  "store": "Olímpica",
+  "title": "Televisor Challenger 75 Pulgadas Qled UHD 4K Google Tv 75Kg290 Bt T2",
+  "url": "https://www.olimpica.com/televisor-challenger-75-pulgadas-qled-google-tv-75kg290-bt-t2/p"
+ },
  "olimpica:2337073": {
   "brand": "Challenger",
   "first_seen": "2026-11-13",
@@ -1797,6 +1819,17 @@
   "store": "Olímpica",
   "title": "Televisor Challenger 65 Pulgadas Qled UHD 4K Google Tv 65Kg290 Bt T2",
   "url": "https://www.olimpica.com/televisor-challenger-65-pulgadas-qled-google-tv-65kg290-bt-t2/p"
+ },
+ "olimpica:2337075": {
+  "brand": "Challenger",
+  "first_seen": "2026-11-20",
+  "item": "tv",
+  "last_price": 1559900,
+  "last_seen": "2026-11-20",
+  "seller": "Olimpica",
+  "store": "Olímpica",
+  "title": "Televisor Challenger 58 Pulgadas Qled UHD 4K Google Tv 58Kg290 Bt T2",
+  "url": "https://www.olimpica.com/televisor-challenger-58-pulgadas-qled-google-tv-58kg290-bt-t2/p"
  },
  "olimpica:2339910": {
   "brand": "Olimpo",
@@ -1876,6 +1909,28 @@
   "title": "Televisor Samsung 55 Pulgadas Mini Led UHD 4K Un55M75H",
   "url": "https://www.olimpica.com/televisor-samsung-55-pulgadas-138cm-mini-led-4k-un55m75h/p"
  },
+ "olimpica:2343810": {
+  "brand": "Samsung",
+  "first_seen": "2026-11-20",
+  "item": "tv",
+  "last_price": 3175146,
+  "last_seen": "2026-11-20",
+  "seller": "Olimpica",
+  "store": "Olímpica",
+  "title": "Televisor Samsung 75 Pulgadas Mini Led UHD 4K Un75M75H",
+  "url": "https://www.olimpica.com/televisor-samsung-75-pulgadas-189cm-mini-led-4k-un75m75h/p"
+ },
+ "olimpica:2343811": {
+  "brand": "Samsung",
+  "first_seen": "2026-11-20",
+  "item": "tv",
+  "last_price": 2687936,
+  "last_seen": "2026-11-20",
+  "seller": "Olimpica",
+  "store": "Olímpica",
+  "title": "Televisor Samsung 65 Pulgadas Mini Led UHD 4K Un65M75H",
+  "url": "https://www.olimpica.com/televisor-samsung-65-pulgadas-163cm-mini-led-4k-un65m75h/p"
+ },
  "olimpica:2343812": {
   "brand": "Samsung",
   "first_seen": "2026-11-13",
@@ -1919,6 +1974,17 @@
   "store": "Olímpica",
   "title": "Televisor Lg 50 Pulgadas Miniled Qned UHD 4K Con Ai Magic Remote 50Qned70Bsa",
   "url": "https://www.olimpica.com/televisor-lg-50-pulgadas-qned-miniled-4k-50qned70bsa-con-ai-magic-remote/p"
+ },
+ "olimpica:2344396": {
+  "brand": "LG",
+  "first_seen": "2026-11-20",
+  "item": "tv",
+  "last_price": 8119942,
+  "last_seen": "2026-11-20",
+  "seller": "Olimpica",
+  "store": "Olímpica",
+  "title": "Televisor Lg 98 Pulgadas Nano UHD 4K Con Ai Magic Remote 98Nu855Bpsa",
+  "url": "https://www.olimpica.com/televisor-lg-98-pulgadas-nano-4k-uhd--98nu855bpsa-con-ai-magic-remote/p"
  },
  "olimpica:2344556": {
   "brand": "CAIXUN",
@@ -1985,6 +2051,17 @@
   "store": "Olímpica",
   "title": "Televisor Samsung 85 Pulgadas Crystal UHD 4K Un85U8500H",
   "url": "https://www.olimpica.com/televisor-samsung-85-pulgadas-215cm-uhd-4k-un85u8500h/p"
+ },
+ "olimpica:2344653": {
+  "brand": "Samsung",
+  "first_seen": "2026-11-20",
+  "item": "tv",
+  "last_price": 1728935,
+  "last_seen": "2026-11-20",
+  "seller": "Olimpica",
+  "store": "Olímpica",
+  "title": "Televisor Samsung 58 Pulgadas Crystal UHD 4K Un58U8000H",
+  "url": "https://www.olimpica.com/televisor-samsung-58-pulgadas-147cm-uhd-4k-un58u8000h/p"
  },
  "olimpica:2344654": {
   "brand": "Samsung",
@@ -2223,7 +2300,7 @@
   "first_seen": "2026-11-12",
   "item": "gta6",
   "last_price": 369900,
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-11-20",
   "seller": "Pepe Ganga",
   "store": "Pepe Ganga",
   "title": "Videojuego PS5 Grand Theft Auto VI (Voucher Descargable) - Playstation",
