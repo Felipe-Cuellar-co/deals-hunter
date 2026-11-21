@@ -1,15 +1,8 @@
-# Deals Hunter — 2026-11-21 07:42 (hora Colombia)
+# Deals Hunter — 2026-11-21 16:40 (hora Colombia)
 
 ## Alertas nuevas en este escaneo
 
-- ✅ **[Televisor Caixun 55 Pulgadas 139Cm Google Qled Uhd C55Kaugq](https://www.olimpica.com/televisor-caixun-55-pulgadas-139cm-google-qled-uhd-c55kaugq/p)** — $1.399.965 en Olímpica  
-  Nuevo mínimo histórico (antes $1.439.964, 8 días de seguimiento)
-- ✅ **[Televisor Hyundai 58 Pulgadas UHD 4K Roku Hyled5811](https://www.olimpica.com/televisor-hyundai-58-pulgadas-147-3cm-hyled5811-roku/p)** — $1.425.647 en Olímpica  
-  Nuevo mínimo histórico (antes $1.452.546, 8 días de seguimiento)
-- ✅ **[Televisor Hyundai QLED SMART 4K 58" Pulgadas HYLED5813QG](https://www.jumbocolombia.com/televisor-qled-smart-4k-58-pulgadas-hyled5813qg-3699755/p)** — $1.499.900 en Jumbo  
-  Nuevo mínimo histórico (antes $1.549.900, 8 días de seguimiento)
-- ✅ **[Televisor Samsung 75 Pulgadas Crystal UHD 4K Un75U8500H](https://www.olimpica.com/televisor-samsung-75-pulgadas-189cm-uhd-4k-un75u8500h/p)** — $3.013.439 en Olímpica  
-  Nuevo mínimo histórico (antes $3.037.938, 8 días de seguimiento)
+Ninguna.
 
 ## Televisor
 
