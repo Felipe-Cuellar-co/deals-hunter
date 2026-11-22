@@ -1,4 +1,4 @@
-# Deals Hunter — 2026-11-21 16:40 (hora Colombia)
+# Deals Hunter — 2026-11-22 01:53 (hora Colombia)
 
 ## Alertas nuevas en este escaneo
 
@@ -6,7 +6,7 @@ Ninguna.
 
 ## Televisor
 
-133 productos seguidos. Los 15 más baratos:
+134 productos seguidos. Los 15 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
@@ -42,13 +42,14 @@ Ninguna.
 
 ## GTA VI
 
-4 productos seguidos. Los 4 más baratos:
+5 productos seguidos. Los 5 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
 | $369.900 | — | — | [Juego Play Station 5 Grand Theft Auto VI (Voucher Descargable)](https://www.jumbocolombia.com/juego-play-station-5-grand-theft-auto-vi-451833/p) | Jumbo |  |
 | $369.900 | — | — | [PS5 Grand Theft Auto VI](https://store.sony.com.co/ps5-grand-theft-auto-vi/p) | Sony Store |  |
 | $369.900 | — | — | [Juego Grand Theft Auto VI para PS5](https://www.panamericana.com.co/juego-grand-theft-auto-vi-para-ps5-731559/p) | Panamericana |  |
+| $369.900 | — | — | [Juego Grand Theft Auto VI para XBOX](https://www.panamericana.com.co/juego-grand-theft-auto-vi-para-xbox-731561/p) | Panamericana |  |
 | $369.900 | — | — | [Juego PS5 Grand Theft Auto VI](https://www.falabella.com.co/falabella-co/product/73764564/juego-ps5-grand-theft-auto-vi) | Falabella |  |
 
 ## Estado de las tiendas
@@ -57,10 +58,10 @@ Ninguna.
 |---|---|
 | Éxito | bloqueada (HTTP 403 from www.exito.com) |
 | Jumbo | ok · 63 productos |
-| Olímpica | ok · 34 productos |
+| Olímpica | ok · 35 productos |
 | Sony Store | ok · 1 productos |
 | Pepe Ganga | ok · 1 productos |
-| Panamericana | ok · 5 productos |
+| Panamericana | ok · 6 productos |
 | Falabella | ok · 40 productos |
 | MercadoLibre (tiendas oficiales) | desactivada |
 
