@@ -1,4 +1,4 @@
-# Deals Hunter — 2026-11-22 11:18 (hora Colombia)
+# Deals Hunter — 2026-11-22 19:55 (hora Colombia)
 
 ## Alertas nuevas en este escaneo
 
@@ -6,7 +6,7 @@ Ninguna.
 
 ## Televisor
 
-133 productos seguidos. Los 15 más baratos:
+134 productos seguidos. Los 15 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
@@ -28,18 +28,16 @@ Ninguna.
 
 ## PlayStation 5 (consola)
 
-8 productos seguidos. Los 8 más baratos:
+6 productos seguidos. Los 6 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
-| $2.899.900 | $2.999.000 | — | [Consola de videojuegos PlayStation 5 Slim Estándar 1TB](https://www.falabella.com.co/falabella-co/product/73713895/consola-ps5-disc-edition) | Falabella |  |
 | $2.999.900 | — | — | [Consola Play Station 5 Digital + Juego Gran Turismo 7 (voucher) + Jueg](https://www.jumbocolombia.com/consola-play-station-5-digital-turismo-7-astro-bot-405553/p) | Jumbo |  |
 | $2.999.900 | — | — | [Consola PlayStation: PS5 Slim Digital + 2 Videojuegos / 825GB de Almac](https://www.falabella.com.co/falabella-co/product/73472607/Consola-PlayStation:-PS5-Slim-Digital-+-2-Videojuegos-825GB-de-Almacenamiento-Edicion-Digital-Videojuegos-Incluidos-Astro-Bot-y-Gran-turismo-7) | Falabella |  |
 | $3.199.900 | — | — | [Consola Play Station 5 Estandar + Juego Gran Turismo 7  + juego Astro ](https://www.jumbocolombia.com/consola-play-station-5-estandar-turismo-7-astro-bot-405558/p) | Jumbo |  |
 | $3.199.900 | — | — | [Consola PS5 HW 2115 Estándar + Juego GT7  + Juego Astro Bot - PlayStat](https://www.pepeganga.com/consola-ps5-hw-2115-estandar--juego-gt7--juego-astro-bot-playstation-711719023937/p) | Pepe Ganga |  |
 | $3.199.900 | — | — | [Consola de videojuegos PS5 5 Slim Estándar 1TB Bundle GT7 + Astro Bot](https://www.falabella.com.co/falabella-co/product/73531272/ps5-hw-2115-bndl-est-gt7-ast) | Falabella |  |
 | $3.399.900 | — | — | [Consola de videojuegos PlayStation 5 Wolverine Bundle](https://www.falabella.com.co/falabella-co/product/73783560/playstation5-digital-edition-bundle) | Falabella |  |
-| $4.399.803 | $4.599.900 | — | [Consola PlayStation 5® Digital PRO 2TB](https://store.sony.com.co/ps5-pro-hw-2tb/p) | Sony Store |  |
 
 ## GTA VI
 
@@ -59,7 +57,7 @@ Ninguna.
 | Éxito | bloqueada (HTTP 403 from www.exito.com) |
 | Jumbo | ok · 63 productos |
 | Olímpica | ok · 35 productos |
-| Sony Store | ok · 2 productos |
+| Sony Store | ok · 1 productos |
 | Pepe Ganga | ok · 1 productos |
 | Panamericana | ok · 5 productos |
 | Falabella | ok · 39 productos |
