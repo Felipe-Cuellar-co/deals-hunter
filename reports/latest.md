@@ -1,17 +1,15 @@
-# Deals Hunter — 2026-12-04 08:53 (hora Colombia)
+# Deals Hunter — 2026-12-04 18:16 (hora Colombia)
 
 ## Alertas nuevas en este escaneo
 
-- ✅ **[Televisor Samsung 65'' Pulgadas Mini LED Smart TV UN65M75HAKXZL](https://www.jumbocolombia.com/televisor-samsung-65-pulgadas-mini-led-smart-tv-un65m75hakxzl-3746492/p)** — $2.499.900 en Jumbo  
-  Nuevo mínimo histórico (antes $2.649.900, 21 días de seguimiento)
-- ✅ **[Televisor Samsung 75" Pulgadas LED UHD 4K Smart TV UN75U8500HKXZL](https://www.jumbocolombia.com/televisor-samsung-75-pulgadas-led-uhd-4k-smart-tv-un75u8500hkxzl-3749789/p)** — $2.849.900 en Jumbo  
-  Nuevo mínimo histórico (antes $2.999.900, 21 días de seguimiento)
-- ✅ **[Televisor Samsung 75" Pulgadas Mini LED 4K Smart TV UN75M75HAKXZL](https://www.jumbocolombia.com/televisor-samsung-75-pulgadas-mini-led-4k-smart-tv-un75m75hakxzl-3749774/p)** — $3.199.900 en Jumbo  
-  Nuevo mínimo histórico (antes $3.249.900, 21 días de seguimiento)
+- ✅ **[Televisor Challenger 55 Pulgadas Qled UHD 4K Arte Google TV 55Tg380](https://www.olimpica.com/televisor-challenger-55-pulgadas-qled-arte-55tg380-bt-t2/p)** — $2.329.900 en Olímpica  
+  Nuevo mínimo histórico (antes $2.629.900, 22 días de seguimiento)
+- ✅ **[Televisor Samsung 85'' Pulgadas LED UHD 4K Smart TV UN85U8500HKXZL](https://www.jumbocolombia.com/televisor-samsung-85-pulgadas-led-uhd-4k-smart-tv-un85u8500hkxzl-3749798/p)** — $4.599.900 en Jumbo  
+  Nuevo mínimo histórico (antes $4.799.000, 22 días de seguimiento)
 
 ## Televisor
 
-146 productos seguidos. Los 15 más baratos:
+142 productos seguidos. Los 15 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
@@ -37,11 +35,12 @@ Sin resultados en las tiendas escaneadas.
 
 ## GTA VI
 
-3 productos seguidos. Los 3 más baratos:
+4 productos seguidos. Los 4 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
 | $369.900 | — | — | [PS5 Grand Theft Auto VI](https://store.sony.com.co/ps5-grand-theft-auto-vi/p) | Sony Store |  |
+| $369.900 | — | — | [Videojuego PS5 Grand Theft Auto VI (Voucher Descargable) - Playstation](https://www.pepeganga.com/videojuego-ps5-grand-theft-auto-vi-voucher-descargable-playstation-710425676314/p) | Pepe Ganga |  |
 | $369.900 | — | — | [Juego Grand Theft Auto VI para PS5](https://www.panamericana.com.co/juego-grand-theft-auto-vi-para-ps5-731559/p) | Panamericana |  |
 | $369.900 | — | — | [Juego PS5 Grand Theft Auto VI](https://www.falabella.com.co/falabella-co/product/73764564/juego-ps5-grand-theft-auto-vi) | Falabella |  |
 
@@ -51,9 +50,9 @@ Sin resultados en las tiendas escaneadas.
 |---|---|
 | Éxito | bloqueada (HTTP 403 from www.exito.com) |
 | Jumbo | ok · 67 productos |
-| Olímpica | ok · 34 productos |
+| Olímpica | error (HTTPError: HTTP 500 from www.olimpica.com) |
 | Sony Store | ok · 1 productos |
-| Pepe Ganga | ok · 0 productos |
+| Pepe Ganga | ok · 1 productos |
 | Panamericana | ok · 5 productos |
 | Falabella | ok · 42 productos |
 | MercadoLibre (tiendas oficiales) | desactivada |
