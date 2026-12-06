@@ -1,4 +1,4 @@
-# Deals Hunter — 2026-12-05 12:15 (hora Colombia)
+# Deals Hunter — 2026-12-05 20:42 (hora Colombia)
 
 ## Alertas nuevas en este escaneo
 
@@ -21,14 +21,18 @@ Ninguna.
 | $1.199.900 | $2.999.900 | $1.199.900 | [Televisor Caixun 50" Pulgadas Smart TV QLED C50VAUGQ](https://www.jumbocolombia.com/televisor-caixun-50-pulgadas-smart-tv-qled-c50vaugq-3726323/p) | Jumbo | ⚠️ La tienda anuncia -60% (antes $2.999.900, sin verificar) |
 | $1.199.900 | — | — | [Televisor Challenger 50 Pulgadas Led UHD Roku Tv 50Kr15  T2](https://www.olimpica.com/televisor-challenger-50-pulgadas-ultra--hd-roku--tv--led-50kr15--t2/p) | Olímpica |  |
 | $1.249.900 | — | — | [Televisor Challenger 50" Pulgadas LED UHD BT GOOGLETV 50TG2771](https://www.jumbocolombia.com/televisor-challenger-50-pulgadas-led-uhd-bt-googletv-50tg2771-3745291/p) | Jumbo |  |
-| $1.329.900 | — | — | [Televisor Challenger 55" Pulgadas LED UHD BT GOOGLETV 55TG2771](https://www.jumbocolombia.com/televisor-challenger-55-pulgadas-led-uhd-bt-googletv-55tg2771-3745284/p) | Jumbo |  |
 | $1.329.900 | — | — | [Televisor Challenger 55" Pulgadas LED UHD BT GOOGLETV 55TG2770](https://www.jumbocolombia.com/televisor-challenger-55-led-uhd-bt-googletv-55tg2770-452518/p) | Jumbo |  |
+| $1.329.900 | — | — | [Televisor Challenger 55" Pulgadas LED UHD BT GOOGLETV 55TG2771](https://www.jumbocolombia.com/televisor-challenger-55-pulgadas-led-uhd-bt-googletv-55tg2771-3745284/p) | Jumbo |  |
 | $1.369.900 | $1.729.900 | — | [Televisor Hyundai de 55” smart 4K UHD LED HYLED5528G](https://www.panamericana.com.co/televisor-hyundai-de-55-smart-4k-uhd-led-hyled5528g-730595/p) | Panamericana |  |
 | $1.399.900 | $3.199.900 | $1.399.900 | [Televisor Caixun 55" Smart TV Qled 4K C55KAUZQ](https://www.jumbocolombia.com/televisor-caixun-55-smart-tv-qled-4k-c55kauzq-436458/p) | Jumbo | ⚠️ La tienda anuncia -56% (antes $3.199.900, sin verificar) |
 
 ## PlayStation 5 (consola)
 
-Sin resultados en las tiendas escaneadas.
+1 productos seguidos. Los 1 más baratos:
+
+| Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
+|---:|---:|---:|---|---|---|
+| $3.199.900 | — | — | [Consola de videojuegos PS5 5 Slim Estándar 1TB Bundle GT7 + Astro Bot](https://www.falabella.com.co/falabella-co/product/73531272/ps5-hw-2115-bndl-est-gt7-ast) | Falabella |  |
 
 ## GTA VI
 
@@ -51,7 +55,7 @@ Sin resultados en las tiendas escaneadas.
 | Sony Store | ok · 1 productos |
 | Pepe Ganga | ok · 1 productos |
 | Panamericana | ok · 5 productos |
-| Falabella | ok · 41 productos |
+| Falabella | ok · 42 productos |
 | MercadoLibre (tiendas oficiales) | desactivada |
 
 ✅ = respaldada por historial propio o precio objetivo · ⚠️ = descuento anunciado por la tienda, sin verificar
