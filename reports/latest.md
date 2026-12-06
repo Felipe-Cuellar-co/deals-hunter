@@ -1,4 +1,4 @@
-# Deals Hunter — 2026-12-06 08:33 (hora Colombia)
+# Deals Hunter — 2026-12-06 17:48 (hora Colombia)
 
 ## Alertas nuevas en este escaneo
 
@@ -6,7 +6,7 @@ Ninguna.
 
 ## Televisor
 
-145 productos seguidos. Los 15 más baratos:
+142 productos seguidos. Los 15 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
@@ -28,11 +28,7 @@ Ninguna.
 
 ## PlayStation 5 (consola)
 
-1 productos seguidos. Los 1 más baratos:
-
-| Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
-|---:|---:|---:|---|---|---|
-| $3.199.900 | — | — | [Consola de videojuegos PS5 5 Slim Estándar 1TB Bundle GT7 + Astro Bot](https://www.falabella.com.co/falabella-co/product/73531272/ps5-hw-2115-bndl-est-gt7-ast) | Falabella |  |
+Sin resultados en las tiendas escaneadas.
 
 ## GTA VI
 
@@ -50,12 +46,12 @@ Ninguna.
 | Tienda | Estado |
 |---|---|
 | Éxito | bloqueada (HTTP 403 from www.exito.com) |
-| Jumbo | ok · 66 productos |
+| Jumbo | ok · 64 productos |
 | Olímpica | ok · 33 productos |
 | Sony Store | ok · 1 productos |
 | Pepe Ganga | ok · 1 productos |
 | Panamericana | ok · 5 productos |
-| Falabella | ok · 44 productos |
+| Falabella | ok · 42 productos |
 | MercadoLibre (tiendas oficiales) | desactivada |
 
 ✅ = respaldada por historial propio o precio objetivo · ⚠️ = descuento anunciado por la tienda, sin verificar
