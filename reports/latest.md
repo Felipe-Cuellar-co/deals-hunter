@@ -1,4 +1,4 @@
-# Deals Hunter — 2026-12-07 21:04 (hora Colombia)
+# Deals Hunter — 2026-12-08 10:32 (hora Colombia)
 
 ## Alertas nuevas en este escaneo
 
@@ -6,11 +6,11 @@ Ninguna.
 
 ## Televisor
 
-142 productos seguidos. Los 15 más baratos:
+141 productos seguidos. Los 15 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
-| $1.099.900 | $2.299.900 | — | [Televisor TCL 50" Pulgadas QLED FHD 50S5K](https://www.jumbocolombia.com/televisor-tcl-50-pulgadas-qled-fhd-50s5k-3732170/p) | Jumbo | ⚠️ La tienda anuncia -52% (antes $2.299.900, sin verificar) |
+| $1.099.900 | $2.299.900 | $1.099.900 | [Televisor TCL 50" Pulgadas QLED FHD 50S5K](https://www.jumbocolombia.com/televisor-tcl-50-pulgadas-qled-fhd-50s5k-3732170/p) | Jumbo | ⚠️ La tienda anuncia -52% (antes $2.299.900, sin verificar) |
 | $1.099.900 | $2.999.000 | $1.099.900 | [Televisor Caixun 50" Smart TV Qled 4K C50KAUGQ](https://www.jumbocolombia.com/televisor-caixun-50-smart-tv-qled-4k-c50kaugq-436460/p) | Jumbo | ⚠️ La tienda anuncia -63% (antes $2.999.000, sin verificar) |
 | $1.099.900 | $2.999.900 | $1.099.900 | [Televisor 50 Pulgadas I inch DVBT I QLED I UHD Roku TV](https://www.falabella.com.co/falabella-co/product/73624355/jvc-50-inch-dvbt-qled-uhd-roku-tv) | Falabella | ⚠️ La tienda anuncia -63% (antes $2.999.900, sin verificar) |
 | $1.129.900 | $2.299.900 | $1.099.900 | [Televisor Hisense 50" Pulgadas QLED FHD Smart TV 50Q4SV](https://www.jumbocolombia.com/smart-tv-qled-fhd-50-pulgadas-hisense-50q4sv-3742197/p) | Jumbo | ⚠️ La tienda anuncia -51% (antes $2.299.900, sin verificar) |
@@ -21,8 +21,8 @@ Ninguna.
 | $1.199.900 | — | — | [Televisor Challenger 50 Pulgadas Led UHD Roku Tv 50Kr15  T2](https://www.olimpica.com/televisor-challenger-50-pulgadas-ultra--hd-roku--tv--led-50kr15--t2/p) | Olímpica |  |
 | $1.220.967 | $3.699.900 | $1.699.000 | [Televisor Caixun 55 Pulgadas Qled UHD WHALEOS Tv C55Kaugq](https://www.olimpica.com/televisor-caixun-55-pulgadas-139cm--google-tv-qled-uhd-c55kaugq/p) | Olímpica | ✅ 28% bajo su mediana de 30 días ($1.699.000) |
 | $1.249.900 | — | — | [Televisor Challenger 50" Pulgadas LED UHD BT GOOGLETV 50TG2771](https://www.jumbocolombia.com/televisor-challenger-50-pulgadas-led-uhd-bt-googletv-50tg2771-3745291/p) | Jumbo |  |
-| $1.329.900 | — | — | [Televisor Challenger 55" Pulgadas LED UHD BT GOOGLETV 55TG2770](https://www.jumbocolombia.com/televisor-challenger-55-led-uhd-bt-googletv-55tg2770-452518/p) | Jumbo |  |
 | $1.329.900 | — | — | [Televisor Challenger 55" Pulgadas LED UHD BT GOOGLETV 55TG2771](https://www.jumbocolombia.com/televisor-challenger-55-pulgadas-led-uhd-bt-googletv-55tg2771-3745284/p) | Jumbo |  |
+| $1.329.900 | — | — | [Televisor Challenger 55" Pulgadas LED UHD BT GOOGLETV 55TG2770](https://www.jumbocolombia.com/televisor-challenger-55-led-uhd-bt-googletv-55tg2770-452518/p) | Jumbo |  |
 | $1.369.900 | $1.729.900 | — | [Televisor Hyundai de 55” smart 4K UHD LED HYLED5528G](https://www.panamericana.com.co/televisor-hyundai-de-55-smart-4k-uhd-led-hyled5528g-730595/p) | Panamericana |  |
 | $1.399.900 | $3.199.900 | $1.399.900 | [Televisor Caixun 55" Smart TV Qled 4K C55KAUZQ](https://www.jumbocolombia.com/televisor-caixun-55-smart-tv-qled-4k-c55kauzq-436458/p) | Jumbo | ⚠️ La tienda anuncia -56% (antes $3.199.900, sin verificar) |
 
@@ -50,7 +50,7 @@ Ninguna.
 | Tienda | Estado |
 |---|---|
 | Éxito | bloqueada (HTTP 403 from www.exito.com) |
-| Jumbo | ok · 64 productos |
+| Jumbo | ok · 63 productos |
 | Olímpica | ok · 33 productos |
 | Sony Store | ok · 1 productos |
 | Pepe Ganga | ok · 1 productos |
