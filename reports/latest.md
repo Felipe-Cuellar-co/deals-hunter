@@ -1,13 +1,12 @@
-# Deals Hunter — 2026-12-07 03:19 (hora Colombia)
+# Deals Hunter — 2026-12-07 21:04 (hora Colombia)
 
 ## Alertas nuevas en este escaneo
 
-- ✅ **[Televisor Samsung 50 Pulgadas Mini Led UHD 4K Un50M75H](https://www.olimpica.com/televisor-samsung-50-pulgadas-125cm-mini-led-4k-un50m75h/p)** — $1.665.239 en Olímpica  
-  Nuevo mínimo histórico (antes $1.692.538, 24 días de seguimiento)
+Ninguna.
 
 ## Televisor
 
-141 productos seguidos. Los 15 más baratos:
+142 productos seguidos. Los 15 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
@@ -29,7 +28,11 @@
 
 ## PlayStation 5 (consola)
 
-Sin resultados en las tiendas escaneadas.
+1 productos seguidos. Los 1 más baratos:
+
+| Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
+|---:|---:|---:|---|---|---|
+| $3.299.000 | — | — | [Consola PlayStation: PS5 Slim Digital + 2 Videojuegos / 825GB de Almac](https://www.falabella.com.co/falabella-co/product/73472607/Consola-PlayStation:-PS5-Slim-Digital-+-2-Videojuegos-825GB-de-Almacenamiento-Edicion-Digital-Videojuegos-Incluidos-Astro-Bot-y-Gran-turismo-7) | Falabella |  |
 
 ## GTA VI
 
@@ -52,7 +55,7 @@ Sin resultados en las tiendas escaneadas.
 | Sony Store | ok · 1 productos |
 | Pepe Ganga | ok · 1 productos |
 | Panamericana | ok · 5 productos |
-| Falabella | ok · 41 productos |
+| Falabella | ok · 43 productos |
 | MercadoLibre (tiendas oficiales) | desactivada |
 
 ✅ = respaldada por historial propio o precio objetivo · ⚠️ = descuento anunciado por la tienda, sin verificar
