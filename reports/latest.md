@@ -1,15 +1,12 @@
-# Deals Hunter — 2026-12-11 00:54 (hora Colombia)
+# Deals Hunter — 2026-12-11 20:33 (hora Colombia)
 
 ## Alertas nuevas en este escaneo
 
-- ✅ **[Televisor Samsung 55'' Pulgadas Neo QLED Smart TV QN55QN70HAKXZL](https://www.jumbocolombia.com/televisor-samsung-55-pulgadas-neo-qled-smart-tv-qn55qn70hakxzl-3746512/p)** — $2.799.900 en Jumbo  
-  44% bajo su mediana de 30 días ($4.999.900)
-- ✅ **[Televisor Challenger 65 Pulgadas Qled UHD 4K Arte Google TV 65Tg380](https://www.olimpica.com/televisor-challenger-65-pulgadas-qled-arte-65tg380-bt-t2/p)** — $2.999.900 en Olímpica  
-  Nuevo mínimo histórico (antes $3.099.900, 27 días de seguimiento)
+Ninguna.
 
 ## Televisor
 
-135 productos seguidos. Los 15 más baratos:
+137 productos seguidos. Los 15 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
@@ -31,14 +28,19 @@
 
 ## PlayStation 5 (consola)
 
-Sin resultados en las tiendas escaneadas.
-
-## GTA VI
-
-2 productos seguidos. Los 2 más baratos:
+1 productos seguidos. Los 1 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
+| $3.299.000 | — | — | [Consola PlayStation: PS5 Slim Digital + 2 Videojuegos / 825GB de Almac](https://www.falabella.com.co/falabella-co/product/73472607/Consola-PlayStation:-PS5-Slim-Digital-+-2-Videojuegos-825GB-de-Almacenamiento-Edicion-Digital-Videojuegos-Incluidos-Astro-Bot-y-Gran-turismo-7) | Falabella |  |
+
+## GTA VI
+
+3 productos seguidos. Los 3 más baratos:
+
+| Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
+|---:|---:|---:|---|---|---|
+| $369.900 | — | — | [PS5 Grand Theft Auto VI](https://store.sony.com.co/ps5-grand-theft-auto-vi/p) | Sony Store |  |
 | $369.900 | — | — | [Juego Grand Theft Auto VI para PS5](https://www.panamericana.com.co/juego-grand-theft-auto-vi-para-ps5-731559/p) | Panamericana |  |
 | $369.900 | — | — | [Juego PS5 Grand Theft Auto VI](https://www.falabella.com.co/falabella-co/product/73764564/juego-ps5-grand-theft-auto-vi) | Falabella |  |
 
@@ -48,11 +50,11 @@ Sin resultados en las tiendas escaneadas.
 |---|---|
 | Éxito | bloqueada (HTTP 403 from www.exito.com) |
 | Jumbo | ok · 61 productos |
-| Olímpica | ok · 29 productos |
-| Sony Store | ok · 0 productos |
+| Olímpica | ok · 33 productos |
+| Sony Store | ok · 1 productos |
 | Pepe Ganga | ok · 0 productos |
 | Panamericana | ok · 5 productos |
-| Falabella | ok · 42 productos |
+| Falabella | ok · 41 productos |
 | MercadoLibre (tiendas oficiales) | desactivada |
 
 ✅ = respaldada por historial propio o precio objetivo · ⚠️ = descuento anunciado por la tienda, sin verificar
