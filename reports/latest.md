@@ -1,4 +1,4 @@
-# Deals Hunter — 2026-12-13 03:37 (hora Colombia)
+# Deals Hunter — 2026-12-13 22:48 (hora Colombia)
 
 ## Alertas nuevas en este escaneo
 
@@ -6,7 +6,7 @@ Ninguna.
 
 ## Televisor
 
-143 productos seguidos. Los 15 más baratos:
+140 productos seguidos. Los 15 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
@@ -24,7 +24,7 @@ Ninguna.
 | $1.199.900 | — | — | [Televisor Challenger 50 Pulgadas Led UHD Roku Tv 50Kr15  T2](https://www.olimpica.com/televisor-challenger-50-pulgadas-ultra--hd-roku--tv--led-50kr15--t2/p) | Olímpica |  |
 | $1.249.900 | — | — | [Televisor Challenger 50" Pulgadas LED UHD BT GOOGLETV 50TG2771](https://www.jumbocolombia.com/televisor-challenger-50-pulgadas-led-uhd-bt-googletv-50tg2771-3745291/p) | Jumbo |  |
 | $1.279.900 | $3.199.900 | $1.399.900 | [Televisor Caixun 55" Smart TV Qled 4K C55KAUZQ](https://www.jumbocolombia.com/televisor-caixun-55-smart-tv-qled-4k-c55kauzq-436458/p) | Jumbo | ⚠️ La tienda anuncia -60% (antes $3.199.900, sin verificar) |
-| $1.300.004 | $2.888.900 | $1.445.350 | [Televisor Hyundai 55 Pulgadas Qled FHD Google Tv Hyled5534Fqg](https://www.olimpica.com/televisor-hyundai-55-pulgadas-google-tv-fhd-hyled5534fqg/p) | Olímpica | ⚠️ La tienda anuncia -55% (antes $2.888.900, sin verificar) |
+| $1.300.004 | $2.888.900 | $1.430.751 | [Televisor Hyundai 55 Pulgadas Qled FHD Google Tv Hyled5534Fqg](https://www.olimpica.com/televisor-hyundai-55-pulgadas-google-tv-fhd-hyled5534fqg/p) | Olímpica | ⚠️ La tienda anuncia -55% (antes $2.888.900, sin verificar) |
 
 ## PlayStation 5 (consola)
 
@@ -51,7 +51,7 @@ Sin resultados en las tiendas escaneadas.
 | Sony Store | ok · 1 productos |
 | Pepe Ganga | ok · 0 productos |
 | Panamericana | ok · 5 productos |
-| Falabella | ok · 45 productos |
+| Falabella | ok · 42 productos |
 | MercadoLibre (tiendas oficiales) | desactivada |
 
 ✅ = respaldada por historial propio o precio objetivo · ⚠️ = descuento anunciado por la tienda, sin verificar
