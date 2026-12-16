@@ -1,15 +1,12 @@
-# Deals Hunter — 2026-12-15 14:34 (hora Colombia)
+# Deals Hunter — 2026-12-16 04:12 (hora Colombia)
 
 ## Alertas nuevas en este escaneo
 
-- ✅ **[Smart TV TCL 75" Pulgadas 4K UHD 75V6C](https://www.jumbocolombia.com/smart-tv-tcl-75-pulgadas-4k-uhd-75v6c-3740272/p)** — $2.599.000 en Jumbo  
-  Nuevo mínimo histórico (antes $2.799.000, 32 días de seguimiento)
-- ✅ **[Televisor Tcl 65" Pulgadas Mini-LED 4K UHD Smart Tv 65C6K](https://www.jumbocolombia.com/televisor-tcl-65-pulgadas-mini-led-4k-uhd-smart-tv-65c6k-3718112/p)** — $3.499.900 en Jumbo  
-  Nuevo mínimo histórico (antes $3.999.900, 32 días de seguimiento)
+Ninguna.
 
 ## Televisor
 
-144 productos seguidos. Los 15 más baratos:
+143 productos seguidos. Los 15 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
@@ -54,12 +51,12 @@
 | Tienda | Estado |
 |---|---|
 | Éxito | bloqueada (HTTP 403 from www.exito.com) |
-| Jumbo | ok · 62 productos |
-| Olímpica | ok · 36 productos |
+| Jumbo | ok · 63 productos |
+| Olímpica | ok · 35 productos |
 | Sony Store | ok · 1 productos |
 | Pepe Ganga | ok · 0 productos |
 | Panamericana | ok · 5 productos |
-| Falabella | ok · 46 productos |
+| Falabella | ok · 45 productos |
 | MercadoLibre (tiendas oficiales) | desactivada |
 
 ✅ = respaldada por historial propio o precio objetivo · ⚠️ = descuento anunciado por la tienda, sin verificar
