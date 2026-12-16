@@ -1,4 +1,4 @@
-# Deals Hunter — 2026-12-16 04:12 (hora Colombia)
+# Deals Hunter — 2026-12-16 16:06 (hora Colombia)
 
 ## Alertas nuevas en este escaneo
 
@@ -6,7 +6,7 @@ Ninguna.
 
 ## Televisor
 
-143 productos seguidos. Los 15 más baratos:
+142 productos seguidos. Los 15 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
@@ -28,21 +28,21 @@ Ninguna.
 
 ## PlayStation 5 (consola)
 
-2 productos seguidos. Los 2 más baratos:
+1 productos seguidos. Los 1 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
-| $2.999.000 | — | — | [Consola de videojuegos PlayStation 5 Slim Estándar 1TB](https://www.falabella.com.co/falabella-co/product/73713895/consola-ps5-disc-edition) | Falabella |  |
 | $3.199.900 | — | — | [Consola Play Station 5 Estandar + Juego Gran Turismo 7  + juego Astro ](https://www.jumbocolombia.com/consola-play-station-5-estandar-turismo-7-astro-bot-405558/p) | Jumbo |  |
 
 ## GTA VI
 
-4 productos seguidos. Los 4 más baratos:
+5 productos seguidos. Los 5 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
 | $369.900 | — | — | [Juego Play Station 5 Grand Theft Auto VI (Voucher Descargable)](https://www.jumbocolombia.com/juego-play-station-5-grand-theft-auto-vi-451833/p) | Jumbo |  |
 | $369.900 | — | — | [PS5 Grand Theft Auto VI](https://store.sony.com.co/ps5-grand-theft-auto-vi/p) | Sony Store |  |
+| $369.900 | — | — | [Videojuego PS5 Grand Theft Auto VI (Voucher Descargable) - Playstation](https://www.pepeganga.com/videojuego-ps5-grand-theft-auto-vi-voucher-descargable-playstation-710425676314/p) | Pepe Ganga |  |
 | $369.900 | — | — | [Juego Grand Theft Auto VI para PS5](https://www.panamericana.com.co/juego-grand-theft-auto-vi-para-ps5-731559/p) | Panamericana |  |
 | $369.900 | — | — | [Juego PS5 Grand Theft Auto VI](https://www.falabella.com.co/falabella-co/product/73764564/juego-ps5-grand-theft-auto-vi) | Falabella |  |
 
@@ -52,9 +52,9 @@ Ninguna.
 |---|---|
 | Éxito | bloqueada (HTTP 403 from www.exito.com) |
 | Jumbo | ok · 63 productos |
-| Olímpica | ok · 35 productos |
+| Olímpica | ok · 33 productos |
 | Sony Store | ok · 1 productos |
-| Pepe Ganga | ok · 0 productos |
+| Pepe Ganga | ok · 1 productos |
 | Panamericana | ok · 5 productos |
 | Falabella | ok · 45 productos |
 | MercadoLibre (tiendas oficiales) | desactivada |
