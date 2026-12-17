@@ -1,8 +1,13 @@
-# Deals Hunter — 2026-12-16 16:06 (hora Colombia)
+# Deals Hunter — 2026-12-17 00:56 (hora Colombia)
 
 ## Alertas nuevas en este escaneo
 
-Ninguna.
+- ✅ **[Televisor Samsung 55'' Pulgadas Neo QLED Smart TV QN55QN70HAKXZL](https://www.jumbocolombia.com/televisor-samsung-55-pulgadas-neo-qled-smart-tv-qn55qn70hakxzl-3746512/p)** — $2.199.900 en Jumbo  
+  21% bajo su mediana de 30 días ($2.799.900); Nuevo mínimo histórico (antes $2.799.900, 13 días de seguimiento)
+- ✅ **[Smart TV 4K Ultra HD Nano 75" Pulgadas LG 75NU855BPSA](https://www.jumbocolombia.com/smart-tv-4k-ultra-hd-nano-75-pulgadas-lg-75nu855bpsa-3745295/p)** — $2.899.900 en Jumbo  
+  Nuevo mínimo histórico (antes $3.099.900, 34 días de seguimiento)
+- ✅ **[Televisor Samsung 75'' Pulgadas Neo QLED Smart TV QN75QN70HAKXZL](https://www.jumbocolombia.com/televisor-samsung-75-pulgadas-neo-qled-smart-tv-qn75qn70hakxzl-3746496/p)** — $4.699.900 en Jumbo  
+  Nuevo mínimo histórico (antes $4.999.900, 34 días de seguimiento)
 
 ## Televisor
 
@@ -23,26 +28,21 @@ Ninguna.
 | $1.199.900 | — | — | [Televisor Challenger 50 Pulgadas Led UHD Roku Tv 50Kr15  T2](https://www.olimpica.com/televisor-challenger-50-pulgadas-ultra--hd-roku--tv--led-50kr15--t2/p) | Olímpica |  |
 | $1.249.900 | — | — | [Televisor Challenger 50" Pulgadas LED UHD BT GOOGLETV 50TG2771](https://www.jumbocolombia.com/televisor-challenger-50-pulgadas-led-uhd-bt-googletv-50tg2771-3745291/p) | Jumbo |  |
 | $1.249.900 | $3.299.900 | — | [Televisor I 50 Pulgadas I 4K UHD I QLED I Google Tv](https://www.falabella.com.co/falabella-co/product/73725709/led-caixun-50-uhd-google-qled) | Falabella | ⚠️ La tienda anuncia -62% (antes $3.299.900, sin verificar) |
-| $1.279.900 | $3.199.900 | $1.399.900 | [Televisor Caixun 55" Smart TV Qled 4K C55KAUZQ](https://www.jumbocolombia.com/televisor-caixun-55-smart-tv-qled-4k-c55kauzq-436458/p) | Jumbo | ⚠️ La tienda anuncia -60% (antes $3.199.900, sin verificar) |
 | $1.300.004 | $2.888.900 | $1.430.751 | [Televisor Hyundai 55 Pulgadas Qled FHD Google Tv Hyled5534Fqg](https://www.olimpica.com/televisor-hyundai-55-pulgadas-google-tv-fhd-hyled5534fqg/p) | Olímpica | ⚠️ La tienda anuncia -55% (antes $2.888.900, sin verificar) |
+| $1.329.900 | — | — | [Televisor Challenger 55" Pulgadas LED UHD BT GOOGLETV 55TG2770](https://www.jumbocolombia.com/televisor-challenger-55-led-uhd-bt-googletv-55tg2770-452518/p) | Jumbo |  |
 
 ## PlayStation 5 (consola)
 
-1 productos seguidos. Los 1 más baratos:
-
-| Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
-|---:|---:|---:|---|---|---|
-| $3.199.900 | — | — | [Consola Play Station 5 Estandar + Juego Gran Turismo 7  + juego Astro ](https://www.jumbocolombia.com/consola-play-station-5-estandar-turismo-7-astro-bot-405558/p) | Jumbo |  |
+Sin resultados en las tiendas escaneadas.
 
 ## GTA VI
 
-5 productos seguidos. Los 5 más baratos:
+4 productos seguidos. Los 4 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
 | $369.900 | — | — | [Juego Play Station 5 Grand Theft Auto VI (Voucher Descargable)](https://www.jumbocolombia.com/juego-play-station-5-grand-theft-auto-vi-451833/p) | Jumbo |  |
 | $369.900 | — | — | [PS5 Grand Theft Auto VI](https://store.sony.com.co/ps5-grand-theft-auto-vi/p) | Sony Store |  |
-| $369.900 | — | — | [Videojuego PS5 Grand Theft Auto VI (Voucher Descargable) - Playstation](https://www.pepeganga.com/videojuego-ps5-grand-theft-auto-vi-voucher-descargable-playstation-710425676314/p) | Pepe Ganga |  |
 | $369.900 | — | — | [Juego Grand Theft Auto VI para PS5](https://www.panamericana.com.co/juego-grand-theft-auto-vi-para-ps5-731559/p) | Panamericana |  |
 | $369.900 | — | — | [Juego PS5 Grand Theft Auto VI](https://www.falabella.com.co/falabella-co/product/73764564/juego-ps5-grand-theft-auto-vi) | Falabella |  |
 
@@ -51,10 +51,10 @@ Ninguna.
 | Tienda | Estado |
 |---|---|
 | Éxito | bloqueada (HTTP 403 from www.exito.com) |
-| Jumbo | ok · 63 productos |
+| Jumbo | ok · 62 productos |
 | Olímpica | ok · 33 productos |
 | Sony Store | ok · 1 productos |
-| Pepe Ganga | ok · 1 productos |
+| Pepe Ganga | ok · 0 productos |
 | Panamericana | ok · 5 productos |
 | Falabella | ok · 45 productos |
 | MercadoLibre (tiendas oficiales) | desactivada |
