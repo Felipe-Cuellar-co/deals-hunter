@@ -650,7 +650,7 @@
   "brand": "SAMSUNG",
   "first_seen": "2026-11-12",
   "item": "tv",
-  "last_price": 6499900,
+  "last_price": 6399900,
   "last_seen": "2026-12-17",
   "seller": "Falabella",
   "store": "Falabella",
@@ -661,7 +661,7 @@
   "brand": "SAMSUNG",
   "first_seen": "2026-11-12",
   "item": "tv",
-  "last_price": 7169900,
+  "last_price": 3999900,
   "last_seen": "2026-12-17",
   "seller": "Falabella",
   "store": "Falabella",
@@ -1832,6 +1832,17 @@
   "store": "Jumbo",
   "title": "Televisor LG 83\" pulgadas 4K Ultra HD OLED OLED83W6PSA",
   "url": "https://www.jumbocolombia.com/televisor-lg-83-4k-ultra-hd-oled-oled83w6psa-453281/p"
+ },
+ "jumbo:466618": {
+  "brand": "HYUNDAI",
+  "first_seen": "2026-12-17",
+  "item": "tv",
+  "last_price": 1599900,
+  "last_seen": "2026-12-17",
+  "seller": "Cencosud - Colombia",
+  "store": "Jumbo",
+  "title": "Televisor Hyundai Qled UHD 60\" Pulgadas HYUNDAI HYLED6007QR",
+  "url": "https://www.jumbocolombia.com/televisor-hyundai-qled-uhd-60-hyundai-hyled6007qr-466618/p"
  },
  "jumbo:466619": {
   "brand": "HYUNDAI",

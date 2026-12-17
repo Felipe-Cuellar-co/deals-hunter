@@ -1,4 +1,4 @@
-# Deals Hunter — 2026-12-17 10:07 (hora Colombia)
+# Deals Hunter — 2026-12-17 15:35 (hora Colombia)
 
 ## Alertas nuevas en este escaneo
 
@@ -46,8 +46,8 @@ Sin resultados en las tiendas escaneadas.
 | Tienda | Estado |
 |---|---|
 | Éxito | bloqueada (HTTP 403 from www.exito.com) |
-| Jumbo | ok · 62 productos |
-| Olímpica | ok · 33 productos |
+| Jumbo | ok · 63 productos |
+| Olímpica | ok · 32 productos |
 | Sony Store | ok · 1 productos |
 | Pepe Ganga | ok · 0 productos |
 | Panamericana | ok · 5 productos |
