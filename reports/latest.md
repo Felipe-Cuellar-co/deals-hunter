@@ -1,12 +1,13 @@
-# Deals Hunter — 2026-12-17 15:35 (hora Colombia)
+# Deals Hunter — 2026-12-18 00:27 (hora Colombia)
 
 ## Alertas nuevas en este escaneo
 
-Ninguna.
+- ✅ **[Televisor Samsung 55'' Pulgadas LED UHD 4K Smart TV UN55U8000FKXZL](https://www.jumbocolombia.com/televisor-samsung-55-pulgadas-led-uhd-4k-smart-tv-un55u8000fkxzl-3682954/p)** — $1.399.900 en Jumbo  
+  Nuevo mínimo histórico (antes $1.549.900, 35 días de seguimiento)
 
 ## Televisor
 
-141 productos seguidos. Los 15 más baratos:
+146 productos seguidos. Los 15 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
@@ -46,12 +47,12 @@ Sin resultados en las tiendas escaneadas.
 | Tienda | Estado |
 |---|---|
 | Éxito | bloqueada (HTTP 403 from www.exito.com) |
-| Jumbo | ok · 63 productos |
-| Olímpica | ok · 32 productos |
+| Jumbo | ok · 64 productos |
+| Olímpica | ok · 33 productos |
 | Sony Store | ok · 1 productos |
 | Pepe Ganga | ok · 0 productos |
 | Panamericana | ok · 5 productos |
-| Falabella | ok · 44 productos |
+| Falabella | ok · 47 productos |
 | MercadoLibre (tiendas oficiales) | desactivada |
 
 ✅ = respaldada por historial propio o precio objetivo · ⚠️ = descuento anunciado por la tienda, sin verificar
