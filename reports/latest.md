@@ -1,4 +1,4 @@
-# Deals Hunter — 2026-12-19 18:04 (hora Colombia)
+# Deals Hunter — 2026-12-20 00:06 (hora Colombia)
 
 ## Alertas nuevas en este escaneo
 
@@ -6,7 +6,7 @@ Ninguna.
 
 ## Televisor
 
-143 productos seguidos. Los 15 más baratos:
+151 productos seguidos. Los 15 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
@@ -20,20 +20,15 @@ Ninguna.
 | $1.199.900 | — | — | [Televisor Challenger 50" Pulgadas LED UHD T2 ROKU 50KR15](https://www.jumbocolombia.com/televisor-challenger-50-pulgadas-led-uhd-t2-roku-50kr15-3745687/p) | Jumbo |  |
 | $1.199.900 | $2.999.000 | $1.099.900 | [Televisor Caixun 50" Smart TV Qled 4K C50KAUGQ](https://www.jumbocolombia.com/televisor-caixun-50-smart-tv-qled-4k-c50kaugq-436460/p) | Jumbo | ⚠️ La tienda anuncia -60% (antes $2.999.000, sin verificar) |
 | $1.199.900 | $2.999.900 | $1.199.900 | [Televisor Caixun 50" Pulgadas Smart TV QLED C50VAUGQ](https://www.jumbocolombia.com/televisor-caixun-50-pulgadas-smart-tv-qled-c50vaugq-3726323/p) | Jumbo | ⚠️ La tienda anuncia -60% (antes $2.999.900, sin verificar) |
+| $1.199.900 | — | — | [Televisor Challenger 50 Pulgadas Led UHD Roku Tv 50Kr15  T2](https://www.olimpica.com/televisor-challenger-50-pulgadas-ultra--hd-roku--tv--led-50kr15--t2/p) | Olímpica |  |
+| $1.220.967 | $3.699.900 | $1.327.931 | [Televisor Caixun 55 Pulgadas Qled UHD WHALEOS Tv C55Kaugq](https://www.olimpica.com/televisor-caixun-55-pulgadas-139cm--google-tv-qled-uhd-c55kaugq/p) | Olímpica | ⚠️ La tienda anuncia -67% (antes $3.699.900, sin verificar) |
 | $1.249.900 | — | — | [Televisor Challenger 50" Pulgadas LED UHD BT GOOGLETV 50TG2771](https://www.jumbocolombia.com/televisor-challenger-50-pulgadas-led-uhd-bt-googletv-50tg2771-3745291/p) | Jumbo |  |
-| $1.249.900 | $3.199.900 | $1.399.900 | [Televisor Caixun 55" Smart TV Qled 4K C55KAUZQ](https://www.jumbocolombia.com/televisor-caixun-55-smart-tv-qled-4k-c55kauzq-436458/p) | Jumbo | ⚠️ La tienda anuncia -61% (antes $3.199.900, sin verificar) |
 | $1.249.900 | $3.299.900 | — | [Televisor I 50 Pulgadas I 4K UHD I QLED I Google Tv](https://www.falabella.com.co/falabella-co/product/73725709/led-caixun-50-uhd-google-qled) | Falabella | ⚠️ La tienda anuncia -62% (antes $3.299.900, sin verificar) |
 | $1.271.115 | $2.888.900 | $1.313.954 | [Televisor Hyundai 55 Pulgadas Qled FHD Google Tv Hyled5534Fqg](https://www.olimpica.com/televisor-hyundai-55-pulgadas-google-tv-fhd-hyled5534fqg/p) | Olímpica | ⚠️ La tienda anuncia -56% (antes $2.888.900, sin verificar) |
-| $1.329.900 | — | — | [Televisor Challenger 55" Pulgadas LED UHD BT GOOGLETV 55TG2770](https://www.jumbocolombia.com/televisor-challenger-55-led-uhd-bt-googletv-55tg2770-452518/p) | Jumbo |  |
 
 ## PlayStation 5 (consola)
 
-2 productos seguidos. Los 2 más baratos:
-
-| Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
-|---:|---:|---:|---|---|---|
-| $2.999.000 | — | — | [Consola de videojuegos PlayStation 5 Slim Estándar 1TB](https://www.falabella.com.co/falabella-co/product/73713895/consola-ps5-disc-edition) | Falabella |  |
-| $3.299.000 | — | — | [Consola PlayStation: PS5 Slim Digital + 2 Videojuegos / 825GB de Almac](https://www.falabella.com.co/falabella-co/product/73472607/Consola-PlayStation:-PS5-Slim-Digital-+-2-Videojuegos-825GB-de-Almacenamiento-Edicion-Digital-Videojuegos-Incluidos-Astro-Bot-y-Gran-turismo-7) | Falabella |  |
+Sin resultados en las tiendas escaneadas.
 
 ## GTA VI
 
@@ -52,11 +47,11 @@ Ninguna.
 |---|---|
 | Éxito | bloqueada (HTTP 403 from www.exito.com) |
 | Jumbo | ok · 65 productos |
-| Olímpica | ok · 29 productos |
+| Olímpica | ok · 34 productos |
 | Sony Store | ok · 1 productos |
 | Pepe Ganga | ok · 0 productos |
 | Panamericana | ok · 5 productos |
-| Falabella | ok · 49 productos |
+| Falabella | ok · 50 productos |
 | MercadoLibre (tiendas oficiales) | desactivada |
 
 ✅ = respaldada por historial propio o precio objetivo · ⚠️ = descuento anunciado por la tienda, sin verificar
