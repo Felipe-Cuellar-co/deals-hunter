@@ -1,4 +1,4 @@
-# Deals Hunter — 2026-12-23 14:01 (hora Colombia)
+# Deals Hunter — 2026-12-23 19:25 (hora Colombia)
 
 ## Alertas nuevas en este escaneo
 
@@ -6,7 +6,7 @@ Ninguna.
 
 ## Televisor
 
-155 productos seguidos. Los 15 más baratos:
+157 productos seguidos. Los 15 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
@@ -53,7 +53,7 @@ Ninguna.
 |---|---|
 | Éxito | bloqueada (HTTP 403 from www.exito.com) |
 | Jumbo | ok · 67 productos |
-| Olímpica | ok · 34 productos |
+| Olímpica | ok · 36 productos |
 | Sony Store | ok · 1 productos |
 | Pepe Ganga | ok · 1 productos |
 | Panamericana | ok · 7 productos |
