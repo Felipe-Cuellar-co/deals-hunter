@@ -733,10 +733,11 @@
   "url": "https://www.falabella.com.co/falabella-co/product/73623100/tv-samsung-55-oled-qn55s85haexzl"
  },
  "falabella:73623103": {
+  "alerted_price": 4597900,
   "brand": "SAMSUNG",
   "first_seen": "2026-11-15",
   "item": "tv",
-  "last_price": 4749900,
+  "last_price": 4597900,
   "last_seen": "2026-12-24",
   "seller": "Falabella",
   "store": "Falabella",
@@ -1522,7 +1523,7 @@
   "brand": "SAMSUNG",
   "first_seen": "2026-11-12",
   "item": "tv",
-  "last_price": 4999900,
+  "last_price": 2699900,
   "last_seen": "2026-12-24",
   "seller": "Cencosud - Colombia",
   "store": "Jumbo",
@@ -2221,6 +2222,28 @@
   "title": "Televisor Hisense 75 Pulgadas UHD 4K Dolby Vision 75A6Nv",
   "url": "https://www.olimpica.com/televisor-hisense-75-pulgadas-uhd-4k-dolby-vision-75a6nv/p"
  },
+ "olimpica:2342545": {
+  "brand": "Hisense",
+  "first_seen": "2026-12-24",
+  "item": "tv",
+  "last_price": 2429946,
+  "last_seen": "2026-12-24",
+  "seller": "Olimpica",
+  "store": "Olímpica",
+  "title": "Televisor Hisense 70 Pulgadas UHD 4K Dolby Vision 70A6Nv",
+  "url": "https://www.olimpica.com/televisor-hisense-70-pulgadas-uhd-4k-dolby-vision-70a6nv/p"
+ },
+ "olimpica:2342547": {
+  "brand": "Hisense",
+  "first_seen": "2026-12-24",
+  "item": "tv",
+  "last_price": 1149950,
+  "last_seen": "2026-12-24",
+  "seller": "Olimpica",
+  "store": "Olímpica",
+  "title": "Televisor Hisense 50 Pulgadas Hi QLED FHD 50Q4SV",
+  "url": "https://www.olimpica.com/televisor-hisense-50-pulgadas-hi-qled-fhd-50q4sv/p"
+ },
  "olimpica:2342548": {
   "brand": "Hisense",
   "first_seen": "2026-11-12",
@@ -2561,8 +2584,8 @@
   "brand": "Hisense",
   "first_seen": "2026-11-19",
   "item": "tv",
-  "last_price": 1517953,
-  "last_seen": "2026-12-01",
+  "last_price": 1550953,
+  "last_seen": "2026-12-24",
   "seller": "Olimpica",
   "store": "Olímpica",
   "title": "Televisor Hisense 50 Pulgadas Uled Miniled U6Esv",
