@@ -1,13 +1,12 @@
-# Deals Hunter — 2026-12-25 10:45 (hora Colombia)
+# Deals Hunter — 2026-12-25 16:20 (hora Colombia)
 
 ## Alertas nuevas en este escaneo
 
-- ✅ **[Televisor / 75 pulgadas /4K UHD QLED /75P7L / Google TV](https://www.falabella.com.co/falabella-co/product/73578914/televisor-tcl-75p7l-qled-etv)** — $2.799.900 en Falabella  
-  13% bajo su mediana de 30 días ($3.199.900)
+Ninguna.
 
 ## Televisor
 
-159 productos seguidos. Los 15 más baratos:
+161 productos seguidos. Los 15 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
@@ -29,21 +28,21 @@
 
 ## PlayStation 5 (consola)
 
-1 productos seguidos. Los 1 más baratos:
+2 productos seguidos. Los 2 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
+| $2.999.900 | — | — | [Consola Play Station 5 Digital + Juego Gran Turismo 7 (voucher) + Jueg](https://www.jumbocolombia.com/consola-play-station-5-digital-turismo-7-astro-bot-405553/p) | Jumbo |  |
 | $3.299.000 | — | — | [Consola PlayStation: PS5 Slim Digital + 2 Videojuegos / 825GB de Almac](https://www.falabella.com.co/falabella-co/product/73472607/Consola-PlayStation:-PS5-Slim-Digital-+-2-Videojuegos-825GB-de-Almacenamiento-Edicion-Digital-Videojuegos-Incluidos-Astro-Bot-y-Gran-turismo-7) | Falabella |  |
 
 ## GTA VI
 
-5 productos seguidos. Los 5 más baratos:
+4 productos seguidos. Los 4 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
 | $369.900 | — | — | [Juego Play Station 5 Grand Theft Auto VI (Voucher Descargable)](https://www.jumbocolombia.com/juego-play-station-5-grand-theft-auto-vi-451833/p) | Jumbo |  |
 | $369.900 | — | — | [PS5 Grand Theft Auto VI](https://store.sony.com.co/ps5-grand-theft-auto-vi/p) | Sony Store |  |
-| $369.900 | — | — | [Videojuego PS5 Grand Theft Auto VI (Voucher Descargable) - Playstation](https://www.pepeganga.com/videojuego-ps5-grand-theft-auto-vi-voucher-descargable-playstation-710425676314/p) | Pepe Ganga |  |
 | $369.900 | — | — | [Juego Grand Theft Auto VI para PS5](https://www.panamericana.com.co/juego-grand-theft-auto-vi-para-ps5-731559/p) | Panamericana |  |
 | $369.900 | — | — | [Juego PS5 Grand Theft Auto VI](https://www.falabella.com.co/falabella-co/product/73764564/juego-ps5-grand-theft-auto-vi) | Falabella |  |
 
@@ -52,10 +51,10 @@
 | Tienda | Estado |
 |---|---|
 | Éxito | bloqueada (HTTP 403 from www.exito.com) |
-| Jumbo | ok · 66 productos |
-| Olímpica | ok · 39 productos |
+| Jumbo | ok · 67 productos |
+| Olímpica | ok · 41 productos |
 | Sony Store | ok · 1 productos |
-| Pepe Ganga | ok · 1 productos |
+| Pepe Ganga | ok · 0 productos |
 | Panamericana | ok · 7 productos |
 | Falabella | ok · 51 productos |
 | MercadoLibre (tiendas oficiales) | desactivada |
