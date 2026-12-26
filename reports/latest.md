@@ -1,4 +1,4 @@
-# Deals Hunter — 2026-12-26 09:55 (hora Colombia)
+# Deals Hunter — 2026-12-26 15:09 (hora Colombia)
 
 ## Alertas nuevas en este escaneo
 
@@ -6,11 +6,11 @@ Ninguna.
 
 ## Televisor
 
-159 productos seguidos. Los 15 más baratos:
+158 productos seguidos. Los 15 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
-| $1.019.949 | $1.999.900 | $1.019.949 | [Televisor Hyundai 50 Pulgadas Qled FHD Google Tv Hyled5031Fqr](https://www.olimpica.com/televisor-hyundai-50-pulgadas-google-tv-fhd-hyled5031fqr/p) | Olímpica | ⚠️ La tienda anuncia -49% (antes $1.999.900, sin verificar) |
+| $1.019.949 | $1.999.900 | $1.019.949 | [Televisor Hyundai 50 Pulgadas Qled FHD Roku Tv Hyled5031Fqr](https://www.olimpica.com/televisor-hyundai-50-pulgadas-google-tv-fhd-hyled5031fqr/p) | Olímpica | ⚠️ La tienda anuncia -49% (antes $1.999.900, sin verificar) |
 | $1.099.900 | $1.419.900 | — | [Televisor Hyundai Qled Smart FHD 50" Pulgadas HYLED5027QFG](https://www.jumbocolombia.com/televisor-qled-smart-fhd-50-pulgadas-hyled5027qfg-3732733/p) | Jumbo |  |
 | $1.099.900 | $2.999.900 | $1.099.900 | [Televisor 50 Pulgadas I inch DVBT I QLED I UHD Roku TV](https://www.falabella.com.co/falabella-co/product/73624355/jvc-50-inch-dvbt-qled-uhd-roku-tv) | Falabella | ⚠️ La tienda anuncia -63% (antes $2.999.900, sin verificar) |
 | $1.099.900 | $2.299.900 | $1.099.900 | [Televisor / 50 pulgadas /2K FHD QLED /50S5K / Google TV](https://www.falabella.com.co/falabella-co/product/73578910/televisor-tcl-50s5k-qled-fhd) | Falabella | ⚠️ La tienda anuncia -52% (antes $2.299.900, sin verificar) |
@@ -51,7 +51,7 @@ Ninguna.
 |---|---|
 | Éxito | bloqueada (HTTP 403 from www.exito.com) |
 | Jumbo | ok · 66 productos |
-| Olímpica | ok · 39 productos |
+| Olímpica | ok · 38 productos |
 | Sony Store | ok · 1 productos |
 | Pepe Ganga | ok · 0 productos |
 | Panamericana | ok · 7 productos |
