@@ -1,4 +1,4 @@
-# Deals Hunter — 2026-12-26 15:09 (hora Colombia)
+# Deals Hunter — 2026-12-26 18:41 (hora Colombia)
 
 ## Alertas nuevas en este escaneo
 
@@ -6,7 +6,7 @@ Ninguna.
 
 ## Televisor
 
-158 productos seguidos. Los 15 más baratos:
+154 productos seguidos. Los 15 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
@@ -21,10 +21,10 @@ Ninguna.
 | $1.199.900 | — | — | [Televisor Challenger 50" Pulgadas LED UHD T2 ROKU 50KR15](https://www.jumbocolombia.com/televisor-challenger-50-pulgadas-led-uhd-t2-roku-50kr15-3745687/p) | Jumbo |  |
 | $1.199.900 | $2.999.000 | $1.199.900 | [Televisor Caixun 50" Smart TV Qled 4K C50KAUGQ](https://www.jumbocolombia.com/televisor-caixun-50-smart-tv-qled-4k-c50kaugq-436460/p) | Jumbo | ⚠️ La tienda anuncia -60% (antes $2.999.000, sin verificar) |
 | $1.199.900 | $2.999.900 | $1.199.900 | [Televisor Caixun 50" Pulgadas Smart TV QLED C50VAUGQ](https://www.jumbocolombia.com/televisor-caixun-50-pulgadas-smart-tv-qled-c50vaugq-3726323/p) | Jumbo | ⚠️ La tienda anuncia -60% (antes $2.999.900, sin verificar) |
-| $1.199.900 | — | — | [Televisor Challenger 50 Pulgadas Led UHD Roku Tv 50Kr15  T2](https://www.olimpica.com/televisor-challenger-50-pulgadas-ultra--hd-roku--tv--led-50kr15--t2/p) | Olímpica |  |
 | $1.199.900 | $1.349.900 | — | [Televisor 55 inch QLED UHD Roku TV](https://www.falabella.com.co/falabella-co/product/73659852/jvc-55-inch-dvbt-qled-uhd-roku-tv) | Falabella |  |
 | $1.249.900 | — | — | [Televisor Challenger 50" Pulgadas LED UHD BT GOOGLETV 50TG2771](https://www.jumbocolombia.com/televisor-challenger-50-pulgadas-led-uhd-bt-googletv-50tg2771-3745291/p) | Jumbo |  |
 | $1.249.900 | $3.299.900 | $1.249.900 | [Televisor I 50 Pulgadas I 4K UHD I QLED I Google Tv](https://www.falabella.com.co/falabella-co/product/73725709/led-caixun-50-uhd-google-qled) | Falabella | ⚠️ La tienda anuncia -62% (antes $3.299.900, sin verificar) |
+| $1.279.900 | $3.199.900 | $1.299.900 | [Televisor Caixun 55" Smart TV Qled 4K C55KAUZQ](https://www.jumbocolombia.com/televisor-caixun-55-smart-tv-qled-4k-c55kauzq-436458/p) | Jumbo | ⚠️ La tienda anuncia -60% (antes $3.199.900, sin verificar) |
 
 ## PlayStation 5 (consola)
 
@@ -51,7 +51,7 @@ Ninguna.
 |---|---|
 | Éxito | bloqueada (HTTP 403 from www.exito.com) |
 | Jumbo | ok · 66 productos |
-| Olímpica | ok · 38 productos |
+| Olímpica | ok · 34 productos |
 | Sony Store | ok · 1 productos |
 | Pepe Ganga | ok · 0 productos |
 | Panamericana | ok · 7 productos |
