@@ -1,4 +1,4 @@
-# Deals Hunter — 2026-12-27 00:50 (hora Colombia)
+# Deals Hunter — 2026-12-27 10:23 (hora Colombia)
 
 ## Alertas nuevas en este escaneo
 
