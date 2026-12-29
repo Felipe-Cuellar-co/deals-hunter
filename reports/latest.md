@@ -1,18 +1,20 @@
-# Deals Hunter — 2026-12-28 21:59 (hora Colombia)
+# Deals Hunter — 2026-12-29 07:37 (hora Colombia)
 
 ## Alertas nuevas en este escaneo
 
-Ninguna.
+- ✅ **[Televisor TCL 75" Pulgadas QLED 4K UHD 75P7L](https://www.jumbocolombia.com/televisor-tcl-75-pulgadas-qled-4k-uhd-75p7l-3744220/p)** — $2.899.900 en Jumbo  
+  Nuevo mínimo histórico (antes $3.199.900, 46 días de seguimiento)
 
 ## Televisor
 
-156 productos seguidos. Los 15 más baratos:
+158 productos seguidos. Los 15 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
 | $1.019.949 | $1.999.900 | $1.019.949 | [Televisor Hyundai 50 Pulgadas Qled FHD Roku Tv Hyled5031Fqr](https://www.olimpica.com/televisor-hyundai-50-pulgadas-google-tv-fhd-hyled5031fqr/p) | Olímpica | ⚠️ La tienda anuncia -49% (antes $1.999.900, sin verificar) |
 | $1.099.900 | $1.419.900 | — | [Televisor Hyundai Qled Smart FHD 50" Pulgadas HYLED5027QFG](https://www.jumbocolombia.com/televisor-qled-smart-fhd-50-pulgadas-hyled5027qfg-3732733/p) | Jumbo |  |
 | $1.099.900 | $2.999.900 | $1.099.900 | [Televisor 50 Pulgadas I inch DVBT I QLED I UHD Roku TV](https://www.falabella.com.co/falabella-co/product/73624355/jvc-50-inch-dvbt-qled-uhd-roku-tv) | Falabella | ⚠️ La tienda anuncia -63% (antes $2.999.900, sin verificar) |
+| $1.099.900 | $2.299.900 | — | [Televisor / 50 Pulgadas / Hi-QLED FHD / 50Q4SV](https://www.falabella.com.co/falabella-co/product/73568537/tv-qled-50-hisense-fhd-50q4sv) | Falabella | ⚠️ La tienda anuncia -52% (antes $2.299.900, sin verificar) |
 | $1.129.900 | $2.299.900 | $1.129.900 | [Televisor Hisense 50" Pulgadas QLED FHD Smart TV 50Q4SV](https://www.jumbocolombia.com/smart-tv-qled-fhd-50-pulgadas-hisense-50q4sv-3742197/p) | Jumbo | ⚠️ La tienda anuncia -51% (antes $2.299.900, sin verificar) |
 | $1.149.900 | $1.579.900 | — | [Televisor Hyundai de 50" smart 4K Roku HYLED5023R4KM](https://www.panamericana.com.co/televisor-hyundai-de-50-smart-tv-4k-hyled5023r4km-714854/p) | Panamericana |  |
 | $1.149.950 | $2.299.900 | — | [Televisor Hisense 50 Pulgadas Hi QLED FHD 50Q4SV](https://www.olimpica.com/televisor-hisense-50-pulgadas-hi-qled-fhd-50q4sv/p) | Olímpica | ⚠️ La tienda anuncia -50% (antes $2.299.900, sin verificar) |
@@ -24,7 +26,6 @@ Ninguna.
 | $1.199.900 | — | — | [Televisor Challenger 50 Pulgadas Led UHD Roku Tv 50Kr15  T2](https://www.olimpica.com/televisor-challenger-50-pulgadas-ultra--hd-roku--tv--led-50kr15--t2/p) | Olímpica |  |
 | $1.199.900 | $1.349.900 | — | [Televisor 55 inch QLED UHD Roku TV](https://www.falabella.com.co/falabella-co/product/73659852/jvc-55-inch-dvbt-qled-uhd-roku-tv) | Falabella |  |
 | $1.249.900 | — | — | [Televisor Challenger 50" Pulgadas LED UHD BT GOOGLETV 50TG2771](https://www.jumbocolombia.com/televisor-challenger-50-pulgadas-led-uhd-bt-googletv-50tg2771-3745291/p) | Jumbo |  |
-| $1.249.900 | $3.299.900 | $1.249.900 | [Televisor I 50 Pulgadas I 4K UHD I QLED I Google Tv](https://www.falabella.com.co/falabella-co/product/73725709/led-caixun-50-uhd-google-qled) | Falabella | ⚠️ La tienda anuncia -62% (antes $3.299.900, sin verificar) |
 
 ## PlayStation 5 (consola)
 
@@ -32,13 +33,14 @@ Sin resultados en las tiendas escaneadas.
 
 ## GTA VI
 
-3 productos seguidos. Los 3 más baratos:
+4 productos seguidos. Los 4 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
 | $369.900 | — | — | [Juego Play Station 5 Grand Theft Auto VI (Voucher Descargable)](https://www.jumbocolombia.com/juego-play-station-5-grand-theft-auto-vi-451833/p) | Jumbo |  |
 | $369.900 | — | — | [PS5 Grand Theft Auto VI](https://store.sony.com.co/ps5-grand-theft-auto-vi/p) | Sony Store |  |
 | $369.900 | — | — | [Juego Grand Theft Auto VI para PS5](https://www.panamericana.com.co/juego-grand-theft-auto-vi-para-ps5-731559/p) | Panamericana |  |
+| $369.900 | — | — | [Juego PS5 Grand Theft Auto VI](https://www.falabella.com.co/falabella-co/product/73764564/juego-ps5-grand-theft-auto-vi) | Falabella |  |
 
 ## Estado de las tiendas
 
@@ -50,7 +52,7 @@ Sin resultados en las tiendas escaneadas.
 | Sony Store | ok · 1 productos |
 | Pepe Ganga | ok · 0 productos |
 | Panamericana | ok · 7 productos |
-| Falabella | error (HTTPError: HTTP 500 from www.falabella.com.co) |
+| Falabella | ok · 49 productos |
 | MercadoLibre (tiendas oficiales) | desactivada |
 
 ✅ = respaldada por historial propio o precio objetivo · ⚠️ = descuento anunciado por la tienda, sin verificar
