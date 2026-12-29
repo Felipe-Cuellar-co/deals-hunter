@@ -933,10 +933,11 @@
   "url": "https://www.falabella.com.co/falabella-co/product/73666475/televisor-100-mini-led-m90h-4k-2026"
  },
  "falabella:73666476": {
+  "alerted_price": 3399900,
   "brand": "SAMSUNG",
   "first_seen": "2026-11-12",
   "item": "tv",
-  "last_price": 3799900,
+  "last_price": 3399900,
   "last_seen": "2026-12-29",
   "seller": "Falabella",
   "store": "Falabella",

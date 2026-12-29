@@ -1,9 +1,9 @@
-# Deals Hunter — 2026-12-29 07:37 (hora Colombia)
+# Deals Hunter — 2026-12-29 17:14 (hora Colombia)
 
 ## Alertas nuevas en este escaneo
 
-- ✅ **[Televisor TCL 75" Pulgadas QLED 4K UHD 75P7L](https://www.jumbocolombia.com/televisor-tcl-75-pulgadas-qled-4k-uhd-75p7l-3744220/p)** — $2.899.900 en Jumbo  
-  Nuevo mínimo histórico (antes $3.199.900, 46 días de seguimiento)
+- ✅ **[Tv 65" Neo Qled Qn65Qn70Hakxzl](https://www.falabella.com.co/falabella-co/product/73666476/tv-smart-65-neo-qled-qn70h-4k)** — $3.399.900 en Falabella  
+  15% bajo su mediana de 30 días ($3.999.900); Nuevo mínimo histórico (antes $3.799.900, 46 días de seguimiento)
 
 ## Televisor
 
