@@ -1,4 +1,4 @@
-# Deals Hunter — 2026-12-30 11:10 (hora Colombia)
+# Deals Hunter — 2026-12-30 17:09 (hora Colombia)
 
 ## Alertas nuevas en este escaneo
 
@@ -6,7 +6,7 @@ Ninguna.
 
 ## Televisor
 
-155 productos seguidos. Los 15 más baratos:
+156 productos seguidos. Los 15 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
@@ -24,7 +24,7 @@ Ninguna.
 | $1.199.900 | — | — | [Televisor Challenger 50 Pulgadas Led UHD Roku Tv 50Kr15  T2](https://www.olimpica.com/televisor-challenger-50-pulgadas-ultra--hd-roku--tv--led-50kr15--t2/p) | Olímpica |  |
 | $1.199.900 | $1.349.900 | — | [Televisor 55 inch QLED UHD Roku TV](https://www.falabella.com.co/falabella-co/product/73659852/jvc-55-inch-dvbt-qled-uhd-roku-tv) | Falabella |  |
 | $1.249.900 | — | — | [Televisor Challenger 50" Pulgadas LED UHD BT GOOGLETV 50TG2771](https://www.jumbocolombia.com/televisor-challenger-50-pulgadas-led-uhd-bt-googletv-50tg2771-3745291/p) | Jumbo |  |
-| $1.249.900 | $2.299.900 | $1.099.900 | [Televisor / 50 pulgadas /2K FHD QLED /50S5K / Google TV](https://www.falabella.com.co/falabella-co/product/73578910/televisor-tcl-50s5k-qled-fhd) | Falabella | ⚠️ La tienda anuncia -46% (antes $2.299.900, sin verificar) |
+| $1.249.900 | $2.299.900 | $1.099.900 | [Televisor TCL 50" Pulgadas QLED FHD 50S5K](https://www.jumbocolombia.com/televisor-tcl-50-pulgadas-qled-fhd-50s5k-3732170/p) | Jumbo | ⚠️ La tienda anuncia -46% (antes $2.299.900, sin verificar) |
 
 ## PlayStation 5 (consola)
 
@@ -32,7 +32,7 @@ Ninguna.
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
-| $2.999.900 | — | — | [Consola Play Station 5 Digital + Juego Gran Turismo 7 (voucher) + Jueg](https://www.jumbocolombia.com/consola-play-station-5-digital-turismo-7-astro-bot-405553/p) | Jumbo |  |
+| $3.299.000 | — | — | [Consola PlayStation: PS5 Slim Digital + 2 Videojuegos / 825GB de Almac](https://www.falabella.com.co/falabella-co/product/73472607/Consola-PlayStation:-PS5-Slim-Digital-+-2-Videojuegos-825GB-de-Almacenamiento-Edicion-Digital-Videojuegos-Incluidos-Astro-Bot-y-Gran-turismo-7) | Falabella |  |
 
 ## GTA VI
 
@@ -50,12 +50,12 @@ Ninguna.
 | Tienda | Estado |
 |---|---|
 | Éxito | bloqueada (HTTP 403 from www.exito.com) |
-| Jumbo | ok · 67 productos |
-| Olímpica | ok · 37 productos |
+| Jumbo | ok · 69 productos |
+| Olímpica | ok · 36 productos |
 | Sony Store | ok · 1 productos |
 | Pepe Ganga | ok · 0 productos |
-| Panamericana | ok · 7 productos |
-| Falabella | ok · 48 productos |
+| Panamericana | ok · 6 productos |
+| Falabella | ok · 49 productos |
 | MercadoLibre (tiendas oficiales) | desactivada |
 
 ✅ = respaldada por historial propio o precio objetivo · ⚠️ = descuento anunciado por la tienda, sin verificar
