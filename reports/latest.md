@@ -1,12 +1,13 @@
-# Deals Hunter — 2026-12-31 01:28 (hora Colombia)
+# Deals Hunter — 2026-12-31 11:27 (hora Colombia)
 
 ## Alertas nuevas en este escaneo
 
-Ninguna.
+- ✅ **[Tv 65" Neo Qled Qn65Qn70Hakxzl](https://www.falabella.com.co/falabella-co/product/73666476/tv-smart-65-neo-qled-qn70h-4k)** — $3.399.900 en Falabella  
+  15% bajo su mediana de 30 días ($3.999.900)
 
 ## Televisor
 
-156 productos seguidos. Los 15 más baratos:
+152 productos seguidos. Los 15 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
@@ -18,13 +19,13 @@ Ninguna.
 | $1.149.950 | $2.299.900 | $1.149.950 | [Televisor Hisense 50 Pulgadas Hi QLED FHD 50Q4SV](https://www.olimpica.com/televisor-hisense-50-pulgadas-hi-qled-fhd-50q4sv/p) | Olímpica | ⚠️ La tienda anuncia -50% (antes $2.299.900, sin verificar) |
 | $1.154.890 | $2.099.800 | — | [Televisor Caixun 50 Pulgadas UHD Smart Google C50Kaug](https://www.olimpica.com/televisor-caixun-50-pulgadas-127cm-smart-google-uhd-c50kaug/p) | Olímpica | ⚠️ La tienda anuncia -45% (antes $2.099.800, sin verificar) |
 | $1.199.900 | — | — | [Televisor Challenger 50" Pulgadas LED UHD T2 ROKU 50KR15](https://www.jumbocolombia.com/televisor-challenger-50-pulgadas-led-uhd-t2-roku-50kr15-3745687/p) | Jumbo |  |
-| $1.199.900 | $2.999.900 | $1.199.900 | [Televisor Caixun 50" Pulgadas Smart TV QLED C50VAUGQ](https://www.jumbocolombia.com/televisor-caixun-50-pulgadas-smart-tv-qled-c50vaugq-3726323/p) | Jumbo | ⚠️ La tienda anuncia -60% (antes $2.999.900, sin verificar) |
 | $1.199.900 | $2.999.000 | $1.199.900 | [Televisor Caixun 50" Smart TV Qled 4K C50KAUGQ](https://www.jumbocolombia.com/televisor-caixun-50-smart-tv-qled-4k-c50kaugq-436460/p) | Jumbo | ⚠️ La tienda anuncia -60% (antes $2.999.000, sin verificar) |
+| $1.199.900 | $2.999.900 | $1.199.900 | [Televisor Caixun 50" Pulgadas Smart TV QLED C50VAUGQ](https://www.jumbocolombia.com/televisor-caixun-50-pulgadas-smart-tv-qled-c50vaugq-3726323/p) | Jumbo | ⚠️ La tienda anuncia -60% (antes $2.999.900, sin verificar) |
 | $1.199.900 | — | — | [Televisor Challenger 50 Pulgadas Led UHD Roku Tv 50Kr15  T2](https://www.olimpica.com/televisor-challenger-50-pulgadas-ultra--hd-roku--tv--led-50kr15--t2/p) | Olímpica |  |
 | $1.199.900 | $1.349.900 | — | [Televisor 55 inch QLED UHD Roku TV](https://www.falabella.com.co/falabella-co/product/73659852/jvc-55-inch-dvbt-qled-uhd-roku-tv) | Falabella |  |
 | $1.249.900 | $2.299.900 | $1.099.900 | [Televisor TCL 50" Pulgadas QLED FHD 50S5K](https://www.jumbocolombia.com/televisor-tcl-50-pulgadas-qled-fhd-50s5k-3732170/p) | Jumbo | ⚠️ La tienda anuncia -46% (antes $2.299.900, sin verificar) |
 | $1.249.900 | — | — | [Televisor Challenger 50" Pulgadas LED UHD BT GOOGLETV 50TG2771](https://www.jumbocolombia.com/televisor-challenger-50-pulgadas-led-uhd-bt-googletv-50tg2771-3745291/p) | Jumbo |  |
-| $1.249.900 | $2.299.900 | $1.099.900 | [Televisor / 50 pulgadas /2K FHD QLED /50S5K / Google TV](https://www.falabella.com.co/falabella-co/product/73578910/televisor-tcl-50s5k-qled-fhd) | Falabella | ⚠️ La tienda anuncia -46% (antes $2.299.900, sin verificar) |
+| $1.249.900 | $3.299.900 | $1.249.900 | [Televisor I 50 Pulgadas I 4K UHD I QLED I Google Tv](https://www.falabella.com.co/falabella-co/product/73725709/led-caixun-50-uhd-google-qled) | Falabella | ⚠️ La tienda anuncia -62% (antes $3.299.900, sin verificar) |
 
 ## PlayStation 5 (consola)
 
@@ -32,12 +33,13 @@ Sin resultados en las tiendas escaneadas.
 
 ## GTA VI
 
-4 productos seguidos. Los 4 más baratos:
+5 productos seguidos. Los 5 más baratos:
 
 | Precio | Antes (tienda) | Mediana 30d | Producto | Tienda | Oferta |
 |---:|---:|---:|---|---|---|
 | $369.900 | — | — | [Juego Play Station 5 Grand Theft Auto VI (Voucher Descargable)](https://www.jumbocolombia.com/juego-play-station-5-grand-theft-auto-vi-451833/p) | Jumbo |  |
 | $369.900 | — | — | [PS5 Grand Theft Auto VI](https://store.sony.com.co/ps5-grand-theft-auto-vi/p) | Sony Store |  |
+| $369.900 | — | — | [Videojuego PS5 Grand Theft Auto VI (Voucher Descargable) - Playstation](https://www.pepeganga.com/videojuego-ps5-grand-theft-auto-vi-voucher-descargable-playstation-710425676314/p) | Pepe Ganga |  |
 | $369.900 | — | — | [Juego Grand Theft Auto VI para PS5](https://www.panamericana.com.co/juego-grand-theft-auto-vi-para-ps5-731559/p) | Panamericana |  |
 | $369.900 | — | — | [Juego PS5 Grand Theft Auto VI](https://www.falabella.com.co/falabella-co/product/73764564/juego-ps5-grand-theft-auto-vi) | Falabella |  |
 
@@ -49,9 +51,9 @@ Sin resultados en las tiendas escaneadas.
 | Jumbo | ok · 69 productos |
 | Olímpica | ok · 35 productos |
 | Sony Store | ok · 1 productos |
-| Pepe Ganga | ok · 0 productos |
+| Pepe Ganga | ok · 1 productos |
 | Panamericana | ok · 7 productos |
-| Falabella | ok · 48 productos |
+| Falabella | ok · 44 productos |
 | MercadoLibre (tiendas oficiales) | desactivada |
 
 ✅ = respaldada por historial propio o precio objetivo · ⚠️ = descuento anunciado por la tienda, sin verificar

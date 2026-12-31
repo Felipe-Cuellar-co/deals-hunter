@@ -934,10 +934,11 @@
   "url": "https://www.falabella.com.co/falabella-co/product/73666475/televisor-100-mini-led-m90h-4k-2026"
  },
  "falabella:73666476": {
+  "alerted_price": 3399900,
   "brand": "SAMSUNG",
   "first_seen": "2026-11-12",
   "item": "tv",
-  "last_price": 3999900,
+  "last_price": 3399900,
   "last_seen": "2026-12-31",
   "seller": "Falabella",
   "store": "Falabella",
@@ -2791,7 +2792,7 @@
   "first_seen": "2026-11-12",
   "item": "gta6",
   "last_price": 369900,
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-31",
   "seller": "Pepe Ganga",
   "store": "Pepe Ganga",
   "title": "Videojuego PS5 Grand Theft Auto VI (Voucher Descargable) - Playstation",
